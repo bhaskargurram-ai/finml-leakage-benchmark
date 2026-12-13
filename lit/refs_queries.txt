@@ -1,0 +1,77 @@
+Welch Goyal 2008 A comprehensive look at the empirical performance of equity premium prediction Review of Financial Studies
+Goyal Welch Zafirov 2024 A comprehensive 2022 look at the empirical performance of equity premium prediction
+Campbell Thompson 2008 Predicting excess stock returns out of sample: Can anything beat the historical average
+Clark West 2007 Approximately normal tests for equal predictive accuracy in nested models
+Diebold Mariano 1995 Comparing predictive accuracy
+Giacomini Rossi 2010 Forecast comparisons in unstable environments
+Rapach Strauss Zhou 2010 Out-of-sample equity premium prediction: Combination forecasts and links to the real economy
+Gu Kelly Xiu 2020 Empirical asset pricing via machine learning
+Kelly Malamud Zhou 2024 The virtue of complexity in return prediction
+Bailey Borwein Lopez de Prado Zhu 2017 The probability of backtest overfitting Journal of Computational Finance
+Bailey Lopez de Prado 2014 The deflated Sharpe ratio: correcting for selection bias, backtest overfitting and non-normality
+Harvey Liu Zhu 2016 ... and the cross-section of expected returns
+Harvey Liu 2015 Backtesting Journal of Portfolio Management
+Hou Xue Zhang 2020 Replicating anomalies
+McLean Pontiff 2016 Does academic research destroy stock return predictability
+Jensen Kelly Pedersen 2023 Is there a replication crisis in finance
+Pesaran Timmermann 1995 Predictability of stock returns: Robustness and economic significance
+Pesaran Timmermann 2007 Selection of estimation window in the presence of breaks
+Timmermann 2008 Elusive return predictability International Journal of Forecasting
+Paye Timmermann 2006 Instability of return prediction models Journal of Empirical Finance
+Lettau Van Nieuwerburgh 2008 Reconciling the return predictability evidence
+Henkel Martin Nardari 2011 Time-varying short-horizon predictability
+Dangl Halling 2012 Predictive regressions with time-varying coefficients
+Farmer Schmidt Timmermann 2023 Pockets of predictability Journal of Finance
+Kaufman Rosset Perlich Stitelman 2012 Leakage in data mining: Formulation, detection, and avoidance
+Kapoor Narayanan 2023 Leakage and the reproducibility crisis in machine-learning-based science Patterns
+Cerqueira Torgo Mozetic 2020 Evaluating time series forecasting models: an empirical study on performance estimation methods
+Bergmeir Hyndman Koo 2018 A note on the validity of cross-validation for evaluating autoregressive time series prediction
+Bergmeir Benitez 2012 On the use of cross-validation for time series predictor evaluation
+Fischer Krauss 2018 Deep learning with long short-term memory networks for financial market predictions
+Krauss Do Huck 2017 Deep neural networks, gradient-boosted trees, random forests: Statistical arbitrage on the S&P 500
+Arnott Harvey Markowitz 2019 A backtesting protocol in the era of machine learning
+Avramov Cheng Metzker 2023 Machine learning vs. economic restrictions: Evidence from stock return predictability
+White 2000 A reality check for data snooping Econometrica
+Hansen 2005 A test for superior predictive ability
+Hansen Lunde Nason 2011 The model confidence set
+Sullivan Timmermann White 1999 Data-snooping, technical trading rule performance, and the bootstrap
+Lo 2002 The statistics of Sharpe ratios Financial Analysts Journal
+Lo MacKinlay 1990 Data-snooping biases in tests of financial asset pricing models
+Novy-Marx 2016 Testing strategies based on multiple signals
+Chen Zimmermann 2022 Open source cross-sectional asset pricing Critical Finance Review
+Leung Lohre Mischlich Shea Stroh 2021 The promises and pitfalls of machine learning for predicting stock returns Journal of Financial Data Science
+Sezer Gudelek Ozbayoglu 2020 Financial time series forecasting with deep learning: A systematic literature review
+Kumbure Lohrmann Luukka Porras 2022 Machine learning techniques and data for stock market forecasting: A literature review Expert Systems with Applications
+Henrique Sobreiro Kimura 2019 Literature review: Machine learning techniques applied to financial market prediction
+Peng de Moraes Souza 2024 Chaos, overfitting and equilibrium: To what extent can machine learning beat the financial market
+Xu Liu 2024 Forecasting the equity premium: can machine learning beat the historical average Quantitative Finance
+Malladi 2026 Regime vs. shock: A machine learning approach to the market timing puzzle
+Croushore Stark 2001 A real-time data set for macroeconomists
+Hodrick Prescott 1997 Postwar U.S. business cycles: An empirical investigation
+Hamilton 2018 Why you should never use the Hodrick-Prescott filter
+Neely Rapach Tu Zhou 2014 Forecasting the equity risk premium: The role of technical indicators
+Ang Bekaert 2007 Stock return predictability: Is it there
+Goyal Welch 2003 Predicting the equity premium with dividend ratios
+Inoue Kilian 2005 In-sample or out-of-sample tests of predictability: Which one should we use
+Hansen Timmermann 2015 Equivalence between out-of-sample forecast comparisons and Wald statistics
+Moskowitz Grinblatt 1999 Do industries explain momentum
+Jegadeesh Titman 1993 Returns to buying winners and selling losers
+Nagel 2025 Seemingly virtuous complexity in return prediction
+Lopez-Lira Tang Zhu 2025 The memorization problem: Can we trust LLMs' economic forecasts
+Glasserman Lin 2024 Assessing look-ahead bias in stock return predictions generated by GPT sentiment analysis
+Shapley 1953 A value for n-person games
+Lundberg Lee 2017 A unified approach to interpreting model predictions
+Ke Meng Finley 2017 LightGBM: A highly efficient gradient boosting decision tree
+Kozak Nagel Santosh 2020 Shrinking the cross-section
+Bianchi Buchner Tamoni 2021 Bond risk premiums with machine learning
+Cakici Fieberg Metko Zaremba 2024 Do anomalies really predict market returns? New data and new evidence Review of Finance
+Dong Li Rapach Zhou 2022 Anomalies and the expected market return Journal of Finance
+Politis Romano 1994 The stationary bootstrap
+Newey West 1987 A simple positive semi-definite heteroskedasticity and autocorrelation consistent covariance matrix
+Ledoit Wolf 2008 Robust performance hypothesis testing with the Sharpe ratio
+Wiecki Campbell Lent Stauth 2016 All that glitters is not gold: Comparing backtest and out-of-sample performance on a large cohort of trading algorithms
+Fama French 1993 Common risk factors in the returns on stocks and bonds
+Hastie Tibshirani Friedman Elements of statistical learning
+Lopez de Prado 2018 Advances in financial machine learning Wiley
+Tashman 2000 Out-of-sample tests of forecasting accuracy: an analysis and review International Journal of Forecasting
+Roberts Bao Biroli et al 2017 Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure Ecography

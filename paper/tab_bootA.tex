@@ -1,0 +1,16 @@
+\begin{table}[t]\centering\small
+\caption{Arena A: sampling uncertainty. Point estimates of $R^2_{OS}$ (\%) and of the inflation $\Delta$ from the clean to the all-channels configuration, with 95\% moving-block bootstrap intervals (12-month blocks, 2{,}000 draws; months resampled jointly across configurations, forecasts held fixed). The last columns give the share of draws in which $\Delta\le 0$ and the bootstrap intervals of the two largest Shapley contributions.}\label{tab:bootA}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrlrlrlrll@{}}\toprule
+Model & Clean & 95\% CI & All on & 95\% CI & $\Delta$ & 95\% CI & $P(\Delta\le0)$ & \multicolumn{2}{l}{Largest channels: $\phi$ [95\% CI]}\\\midrule
+Ridge & 0.28 & [-2.19, 2.83] & 3.03 & [0.58, 5.54] & 2.75 & [0.09, 5.92] & 0.021 & TUNE 2.19 [-0.56, 6.87] & FSEL 1.16 [0.24, 1.98]\\
+Lasso & 0.57 & [-1.52, 2.55] & 2.65 & [1.42, 4.28] & 2.08 & [-0.06, 4.74] & 0.026 & HP 0.97 [-0.53, 2.94] & TUNE 0.71 [-0.72, 2.63]\\
+Elastic net & 0.63 & [-1.69, 2.81] & 2.44 & [0.32, 4.81] & 1.81 & [-0.69, 4.90] & 0.072 & TUNE 2.12 [-0.81, 7.11] & HP -0.70 [-6.57, 3.46]\\
+PCR & 0.09 & [-3.23, 3.16] & 3.62 & [0.40, 6.91] & 3.53 & [0.97, 7.16] & 0.004 & HP 2.34 [-0.71, 5.80] & TUNE 1.99 [-0.36, 6.05]\\
+Random forest & -1.92 & [-7.15, 2.16] & 3.03 & [1.50, 4.91] & 4.95 & [1.23, 9.80] & 0.003 & HP 2.85 [-0.27, 6.90] & FSEL 1.91 [0.66, 3.13]\\
+LightGBM & -3.70 & [-9.44, 0.70] & 1.40 & [-0.97, 3.99] & 5.10 & [0.27, 11.08] & 0.018 & HP 3.37 [-0.47, 8.35] & FSEL 1.67 [-0.11, 3.45]\\
+Combination & 1.00 & [-0.61, 2.57] & 2.96 & [1.89, 4.41] & 1.96 & [0.88, 3.49] & 0.001 & HP 1.29 [0.18, 2.84] & FSEL 0.71 [0.39, 1.00]\\
+Best of grid & -4.07 & [-10.96, 1.19] & 3.62 & [0.40, 6.91] & 7.68 & [3.24, 13.04] & 0.000 & TUNE 9.27 [1.36, 23.42] & HP -1.56 [-10.97, 4.76]\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{table}

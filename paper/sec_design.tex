@@ -1,0 +1,51 @@
+\section{Benchmark design}\label{sec:design}
+
+The benchmark has one rule: within an arena, everything except the switched channels stays fixed. Data, sample split, model families, hyper-parameter grids, refitting schedule, random seeds and evaluation metrics are identical across all $2^5=32$ leakage configurations. Figure~\ref{fig:design} summarises the design.
+
+\begin{figure}[t]\centering
+\ifdefined\UseCodeFigOne
+\includegraphics[width=\textwidth]{figs/fig1_design.pdf}
+\caption{Benchmark design. Each arena runs a walk-forward pipeline in which five binary leakage channels can be switched on. The full factorial ($2^5$ configurations) is run on real data and, in a placebo world, on data in which the predictor--return link is destroyed by permutation. Inflation is attributed to channels with Shapley values and split by market regime.}
+\else
+\includegraphics[width=\textwidth]{figs/fig1_design_paperviz.jpg}
+\caption{Benchmark design. Each arena runs a walk-forward pipeline in which five binary leakage channels can be switched on. The full factorial ($2^5$ configurations) is run on real data and, in a placebo world, on data in which the predictor--return link is destroyed by permutation. Inflation is attributed to channels with Shapley values and split by market regime; the evidence feeds the point-in-time walk-forward protocol (PIT-WF). Small chart icons inside the panels are schematic and do not show results; all results appear in Figures~\ref{fig:A_shapley}--\ref{fig:placebo}. Schematic drafted with PaperVizAgent (Google Research, open-source multi-agent illustration framework) driving OpenAI GPT-5.5 for planning and critique and GPT-Image-2 for rendering; the author specified the content and checked every label.}\fi\label{fig:design}
+\end{figure}
+
+\subsection{Arena A: the equity premium}
+
+\paragraph{Data.} We use the monthly predictor file of \citet{goyal2024}, updated through December 2024. The target is the log excess return of the CRSP value-weighted index over the Treasury bill rate in month $t$, and the 14 predictors are the standard set of \citet{welch2008}: dividend--price ratio (dp), dividend yield (dy), earnings--price ratio (ep), dividend payout (de), stock variance (svar), book-to-market (bm), net equity expansion (ntis), Treasury bill rate (tbl), long-term yield (lty), long-term return (ltr), term spread (tms), default yield spread (dfy), default return spread (dfr) and inflation (infl), all observed at the end of month $t-1$. The estimation sample begins in December 1931, after a 60-month burn-in for the one-sided filter, and the out-of-sample period runs from January 1957 to December 2024 (816 months).
+
+\paragraph{Models.} Nine families cover the methods used in the literature: kitchen-sink OLS, ridge, lasso, elastic net, principal-component regression (PCR), random forest, LightGBM \citep{ke2017}, a multilayer perceptron (MLP) and the equal-weighted combination of univariate forecasts \citep{rapach2010}. Each family has a small grid (35 grid points in total; Appendix~\ref{app:grids}). We also report a ``best'' meta-family that selects among all 35 points, which mimics a researcher who compares many models and reports the winner.
+
+\paragraph{Walk-forward.} Models are re-estimated every January on an expanding window and forecast the next 12 months. In clean mode, hyper-parameters are chosen each year on a validation block formed by the last ten years of the training window, after which the model is refitted on the full window. A predictor-screening step keeps the six predictors with the largest absolute correlation with the target in the training window. Persistent predictors (dp, dy, ep, bm, tbl, lty, dfy) are detrended with a one-sided Hodrick--Prescott filter ($\lambda=129{,}600$), recomputed at each date on data available at that date.
+
+\paragraph{Channels.} SCALE standardises predictors with full-sample moments. PUB drops the one-month release lag of CPI inflation. HP replaces the one-sided filter with the two-sided filter run on the whole sample. FSEL screens predictors on the whole sample. TUNE selects, for each family, the grid point with the highest out-of-sample $R^2$ over 1957--2024.
+
+\paragraph{Metrics.} We report the out-of-sample $R^2$ of \citet{campbell2008} relative to the recursive historical average, $R^2_{OS}=1-\sum_t (r_t-\hat r_t)^2/\sum_t (r_t-\bar r_t)^2$, the one-sided test of \citet{clark2007}, and the annualised certainty-equivalent return (CER) gain of a mean--variance investor with relative risk aversion three whose equity weight is $\hat r_t/(3\hat\sigma^2_t)$, bounded in $[0,1.5]$, where $\hat\sigma^2_t$ is the 60-month rolling variance \citep{campbell2008,rapach2010}.
+
+\subsection{Arena B: the cross-section of industries}
+
+\paragraph{Data.} We use daily value-weighted returns of the 49 industry portfolios and the daily Fama--French factors from the Kenneth French Data Library \citep{french2026}, from January 1969 to October 2026. Industry momentum is a well-documented cross-sectional effect \citep{moskowitz1999}, which makes the arena a realistic test bed rather than a pure-noise exercise.
+
+\paragraph{Features and target.} At the close of day $t$ we compute ten features per industry from returns up to $t$: returns over 1, 5, 21 and 63 days, 12-1 momentum, 21- and 63-day volatility, 63-day market beta, and two market-wide features (21-day market return and volatility). Industry features are converted to cross-sectional ranks each day. The target is the cross-sectionally demeaned log excess return over days $t+1$ to $t+5$.
+
+\paragraph{Models and walk-forward.} Ridge regression (three penalties) and LightGBM (four configurations) are trained on a rolling ten-year window of daily observations and re-estimated every January from 1991 to 2026. Training rows whose label window crosses into the test year are purged. In clean mode, hyper-parameters are chosen each year by the mean daily rank information coefficient (IC) on the last three years of the training window, after a purge of five days. Feature screening keeps the seven features with the highest absolute IC in the training window. An industry's mean target in the training window enters as an additional feature.
+
+\paragraph{Channels.} ALIGN shifts every feature forward by one trading day, so that the feature stamped $t$ contains the return of day $t+1$, the first day of the label window; this mimics joining close-to-close data on the wrong timestamp. ENTITY replaces the training-window industry mean with the full-sample mean. FSEL screens features on the full sample. CVSHUF selects hyper-parameters by shuffled three-fold cross-validation on the training window, so that overlapping five-day labels straddle folds. TUNE selects the grid point with the highest out-of-sample net Sharpe ratio and overrides CVSHUF.
+
+\paragraph{Portfolios and metrics.} Every fifth trading day we buy the ten industries with the highest forecast and sell the ten with the lowest, equally weighted, and hold for five days. We charge 10 basis points per unit of one-way turnover. We report annualised gross and net Sharpe ratios, the mean rank IC, the deflated Sharpe ratio \citep{bailey2014dsr} and the probability of backtest overfitting from combinatorially symmetric cross-validation \citep{bailey2017pbo}. A 12-1 momentum sort and a 5-day reversal sort serve as non-ML baselines.
+
+\subsection{Leakage versus researcher degrees of freedom}
+Not all channels are leakage in the narrow sense. ALIGN, PUB, HP, SCALE, FSEL and ENTITY put information from the evaluation period into the features or the model, so even a single, pre-registered trial is contaminated. TUNE and CVSHUF are \emph{selection} channels: each trial is honest, but the choice among trials uses the test period (TUNE) or a validation scheme that overlaps it (CVSHUF). START, studied separately in Section~\ref{sec:regime}, is a pure researcher degree of freedom. We keep the three groups together because they enter the same reported number and are rarely distinguishable from a paper's text, but we report them separately whenever the distinction matters, and the placebo world in Section~\ref{sec:placebo} separates them empirically. ALIGN is deliberately the most extreme channel. It is not a straw man: a one-bar shift is the typical outcome of joining close-to-close prices with signals time-stamped at the open or of using a vendor's end-of-day date for data released the next morning, and it serves as an upper bound against which the subtler channels can be judged.
+
+\subsection{The placebo world}
+
+To measure how much ``performance'' a channel can manufacture when there is nothing to find, we re-run the full factorial on data with no predictability. In Arena A we randomly permute the months of the target relative to the predictors (20 permutations, linear models, PCR, LightGBM and the combination forecast). In Arena B we randomly permute the order of trading days before computing features and targets, which keeps the cross-sectional covariance of returns intact but removes all time-series structure (five permutations of the configurations without ALIGN, two of the full factorial). In both cases the true out-of-sample $R^2$ is at most zero and the true Sharpe ratio is zero, so any positive value measures pure leakage or selection.
+
+\subsection{Attribution}
+
+Let $v(S)$ be a metric under the configuration in which the channels in $S$ are on. Total inflation is $v(\mathcal{C})-v(\varnothing)$, where $\mathcal{C}$ is the set of all five channels. We attribute it to channels with Shapley values,
+\begin{equation}
+\phi_c=\sum_{S\subseteq \mathcal{C}\setminus\{c\}}\frac{|S|!\,(|\mathcal{C}|-|S|-1)!}{|\mathcal{C}|!}\bigl[v(S\cup\{c\})-v(S)\bigr],
+\end{equation}
+which sum exactly to total inflation and average each channel's marginal effect over all orders in which shortcuts can be combined \citep{shapley1953}. We also report each channel's \emph{solo} effect $v(\{c\})-v(\varnothing)$; the gap between solo and Shapley effects measures interactions.

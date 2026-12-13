@@ -1,0 +1,71 @@
+journal,year,doi,title
+IRFA,2026,https://doi.org/10.1016/j.irfa.2026.105465,Can central bankers' talk predict bank stock returns? A machine learning approach
+FRL,2022,https://doi.org/10.1016/j.frl.2022.103143,Aggregate Investor Attention and Bitcoin Return: The Long Short-term Memory Networks Perspective
+JForecast,2025,https://doi.org/10.1002/for.70007,On the Optimal Selection of Time‐Lag Embedding Dimension for Deep Learning Approaches in Financial Forecasting With Big Data
+JForecast,2025,https://doi.org/10.1002/for.70046,Leveraging an Integrated First and Second Moments Modeling Approach for Optimal Trading Strategies: Evidence From the Indian Pharma Sector in the Pre‐ and Post‐COVID‐19 Era
+JEF,2026,https://doi.org/10.1016/j.jempfin.2026.101798,Enhancing portfolio resilience to systemic risk: A neural network approach
+JForecast,2023,https://doi.org/10.1002/for.2970,"Fama–French three versus five, which model is better? A machine learning approach"
+QF,2026,https://doi.org/10.1080/14697688.2026.2720623,Variable selection for minimum-variance portfolios
+JForecast,2023,https://doi.org/10.1002/for.2955,Bayesian bilinear neural network for predicting the mid‐price dynamics in limit‐order book markets
+FinInnov,2019,https://doi.org/10.1186/s40854-019-0138-0,Predicting the daily return direction of the stock market using hybrid machine learning algorithms
+FinInnov,2025,https://doi.org/10.1186/s40854-025-00870-0,How well do machine learning models in finance work?
+CompEcon,2026,https://doi.org/10.1007/s10614-026-11338-3,Regime-Aware Adaptive Forecasting Framework for Bitcoin Prices Using Probabilistic Generative Models
+CompEcon,2022,https://doi.org/10.1007/s10614-022-10325-8,"Modeling Bitcoin Prices using Signal Processing Methods, Bayesian Optimization, and Deep Neural Networks"
+FinInnov,2021,https://doi.org/10.1186/s40854-021-00243-3,An efficient stock market prediction model using hybrid feature reduction method based on variational autoencoders and recursive feature elimination
+CompEcon,2024,https://doi.org/10.1007/s10614-024-10711-4,"Stock Market Forecasting Using a Neural Network Through Fundamental Indicators, Technical Indicators and Market Sentiment Analysis"
+CompEcon,2024,https://doi.org/10.1007/s10614-024-10694-2,Dynamics in Realized Volatility Forecasting: Evaluating GARCH Models and Deep Learning Algorithms Across Parameter Variations
+CompEcon,2024,https://doi.org/10.1007/s10614-024-10664-8,Decentralized Storage Cryptocurrencies: An Innovative Network-Based Model for Identifying Effective Entities and Forecasting Future Price Trends
+IJF,2026,https://doi.org/10.1016/j.ijforecast.2026.11.001,A transfer-entropy-based deep multi-feature model for crude oil price forecasting
+FRL,2023,https://doi.org/10.1016/j.frl.2023.104419,Fund performance evaluation with explainable artificial intelligence
+FinInnov,2024,https://doi.org/10.1186/s40854-023-00520-3,"The nexus between the volatility of Bitcoin, gold, and American stock markets during the COVID-19 pandemic: evidence from VAR-DCC-EGARCH and ANN models"
+JForecast,2022,https://doi.org/10.1002/for.2922,Forecasting and trading Bitcoin with machine learning techniques and a hybrid volatility/sentiment leverage
+JForecast,2023,https://doi.org/10.1002/for.3021,Stock picking with machine learning
+CompEcon,2025,https://doi.org/10.1007/s10614-025-10919-y,The Effect of Data Types’ on the Performance of Machine Learning Algorithms for Cryptocurrency Prediction
+FRL,2022,https://doi.org/10.1016/j.frl.2022.102856,Boosting agnostic fundamental analysis: Using machine learning to identify mispricing in European stock markets
+JForecast,2024,https://doi.org/10.1002/for.3114,"Forecasting of cryptocurrencies: Mapping trends, influential sources, and research themes"
+JForecast,2025,https://doi.org/10.1002/for.70074,Combined Effects of Fat‐Tail and Spread Forecasting on Pairs Trading: A Hybrid Model Based on Integrating VAR With GRU Models
+JForecast,2024,https://doi.org/10.1002/for.3101,"Volatility forecasting for stock market incorporating media reports, investors' sentiment, and attention based on MTGNN model"
+FinInnov,2026,https://doi.org/10.1186/s40854-026-00954-5,LSTM-based detection of adaptive market dynamics in Morocco
+QF,2026,https://doi.org/10.1080/14697688.2025.2591906,Surpassing stock market's noise-nonstationarity tradeoff by causal-based domain discovery
+QF,2019,https://doi.org/10.1080/14697688.2019.1622314,Encoding of high-frequency order information and prediction of short-term stock price by deep learning
+JForecast,2024,https://doi.org/10.1002/for.3220,Vector SHAP Values for Machine Learning Time Series Forecasting
+FinInnov,2023,https://doi.org/10.1186/s40854-023-00488-0,Intelligent option portfolio model with perspective of shadow price and risk-free profit
+QF,2026,https://doi.org/10.1080/14697688.2026.2740081,A regularized instrumented principal components analysis
+CompEcon,2023,https://doi.org/10.1007/s10614-023-10373-8,LSTM–GARCH Hybrid Model for the Prediction of Volatility in Cryptocurrency Portfolios
+FinInnov,2026,https://doi.org/10.1186/s40854-026-00927-8,Machine learning-based portfolio optimization: comparative analysis with the all-weather portfolio strategy
+JForecast,2026,https://doi.org/10.1002/for.70098,Adaptive Model Integration for Stock Price Forecasting With CNN‐ATTN‐BiLSTM
+JForecast,2023,https://doi.org/10.1002/for.2978,A hybrid forecasting model based on deep learning feature extraction and statistical arbitrage methods for stock trading strategies
+JForecast,2025,https://doi.org/10.1002/for.70082,A Fuzzy Framework for Realized Volatility Prediction: Empirical Evidence From Equity Markets
+JForecast,2026,https://doi.org/10.1002/for.70099,"Image‐Based Deep Learning Models for Stock Predictions: Combining Line, Candlestick, and Bar Charts"
+FRL,2020,https://doi.org/10.1016/j.frl.2020.101755,Forecasting the price of Bitcoin using deep learning
+FinInnov,2019,https://doi.org/10.1186/s40854-019-0131-7,Indian stock market prediction using artificial neural networks on tick data
+JForecast,2022,https://doi.org/10.1002/for.2848,A dynamic scenario‐driven technique for stock price prediction and trading
+FinInnov,2021,https://doi.org/10.1186/s40854-021-00269-7,"DAViS: a unified solution for data collection, analyzation, and visualization in real-time stock market prediction"
+FinInnov,2024,https://doi.org/10.1186/s40854-023-00604-0,Implementation of deep learning models in predicting ESG index volatility
+JForecast,2026,https://doi.org/10.1002/for.70238,"Uncertainty, Volatility, and Renewable Energy Stock Returns: Evidence From Regime‐Dependent and Machine‐Learning Forecasting Models"
+IJF,2020,https://doi.org/10.1016/j.ijforecast.2020.05.001,The role of text-extracted investor sentiment in Chinese stock price prediction with the enhancement of deep learning
+JForecast,2022,https://doi.org/10.1002/for.2846,Cryptocurrency exchanges: Predicting which markets will remain active
+QF,2023,https://doi.org/10.1080/14697688.2022.2162432,Integrating prediction in mean-variance portfolio optimization
+QF,2025,https://doi.org/10.1080/14697688.2025.2548897,Spatial-temporal stock movement prediction and portfolio selection based on the semantic company relationship graph
+JForecast,2026,https://doi.org/10.1002/for.70146,Forecasting Financial Risk Using Quantile Random Forests
+JForecast,2026,https://doi.org/10.1002/for.70192,Forecasting Volatility in the Chinese Stock Market Using Deep Learning‐Based Hybrid Factor Models
+FRL,2021,https://doi.org/10.1016/j.frl.2021.102375,Cryptocurrency network factors and gold
+IJF,2025,https://doi.org/10.1016/j.ijforecast.2024.12.002,Predicting value at risk for cryptocurrencies with generalized random forests
+JForecast,2024,https://doi.org/10.1002/for.3071,Stock movement prediction: A multi‐input LSTM approach
+JForecast,2024,https://doi.org/10.1002/for.3168,Structured multifractal scaling of the principal cryptocurrencies: Examination using a self‐explainable machine learning
+CompEcon,2026,https://doi.org/10.1007/s10614-026-11394-9,When Richer Information Does Not Improve Allocation: Machine Learning and Portfolio Optimisation in NFT-Ecosystem Tokens
+CompEcon,2021,https://doi.org/10.1007/s10614-021-10145-2,Is Deep-Learning and Natural Language Processing Transcending the Financial Forecasting? Investigation Through Lens of News Analytic Process
+JForecast,2020,https://doi.org/10.1002/for.2690,Market timing using combined forecasts and machine learning
+FinInnov,2024,https://doi.org/10.1186/s40854-024-00644-0,Forecasting relative returns for S&P 500 stocks using machine learning
+FinInnov,2024,https://doi.org/10.1186/s40854-024-00648-w,Forecasting returns with machine learning and optimizing global portfolios: evidence from the Korean and U.S. stock markets
+IRFA,2024,https://doi.org/10.1016/j.irfa.2024.103494,Environment-specific political risk discourse and expected crash risk: The role of political activism
+CompEcon,2024,https://doi.org/10.1007/s10614-024-10792-1,Neural Network for Valuing Bitcoin Options Under Jump-Diffusion and Market Sentiment Model
+CompEcon,2024,https://doi.org/10.1007/s10614-024-10611-7,Analysis of Frequent Trading Effects of Various Machine Learning Models
+FinInnov,2022,https://doi.org/10.1186/s40854-022-00336-7,Hybrid data decomposition-based deep learning for Bitcoin prediction and algorithm trading
+FinInnov,2025,https://doi.org/10.1186/s40854-025-00754-3,An automated adaptive trading system for enhanced performance of emerging market portfolios
+JForecast,2024,https://doi.org/10.1002/for.3200,Predicting Equity Premium: A New Momentum Indicator Selection Strategy With Machine Learning
+FinInnov,2024,https://doi.org/10.1186/s40854-024-00622-6,A structural VAR and VECM modeling method for open-high-low-close data contained in candlestick chart
+IRFA,2024,https://doi.org/10.1016/j.irfa.2024.103569,What drives stock returns across countries? Insights from machine learning models
+QF,2023,https://doi.org/10.1080/14697688.2023.2203844,Deep-learning models for forecasting financial risk premia and their interpretations
+JForecast,2024,https://doi.org/10.1002/for.3077,Forecasting realized volatility of crude oil futures prices based on machine learning
+JForecast,2024,https://doi.org/10.1002/for.3108,An ensemble model for stock index prediction based on media attention and emotional causal inference

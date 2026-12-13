@@ -1,0 +1,35 @@
+\documentclass[preprint,authoryear,12pt]{elsarticle}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,enumitem,multirow,xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{adjustbox,microtype}
+\setlength{\emergencystretch}{3em}
+\usepackage{setspace}\setstretch{1.1}
+\input{numbers}
+\journal{Journal of Forecasting}
+\def\UseCodeFigOne{}
+\begin{document}
+\begin{frontmatter}
+\title{How much of financial machine learning is leakage? A critical survey, factorial benchmark and point-in-time walk-forward protocol}
+\author[1]{Bhaskar Gurram\corref{cor1}}
+\ead{gurrambhaskar.ai@gmail.com}
+\cortext[cor1]{Corresponding author.}
+\address[1]{Independent Researcher}
+\input{abstract}
+\end{frontmatter}
+\input{sec_intro}
+\input{sec_survey}
+\input{sec_audit}
+\input{sec_design}
+\input{sec_resA}
+\input{sec_resB}
+\input{sec_placebo}
+\input{sec_regime}
+\input{sec_protocol}
+\input{sec_conclusion}
+\input{sec_declarations}
+\bibliographystyle{elsarticle-harv}
+\bibliography{refs}
+\appendix
+\input{sec_appendix}
+\end{document}

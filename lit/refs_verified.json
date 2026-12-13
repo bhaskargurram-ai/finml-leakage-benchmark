@@ -1,0 +1,1763 @@
+[
+{
+"q": "Welch Goyal 2008 A comprehensive look at the empirical performance of equity premium prediction Review of Financial Studies",
+"doi": "10.1093/rfs/hhm014",
+"title": "A Comprehensive Look at The Empirical Performance of Equity Premium Prediction",
+"journal": "Review of Financial Studies",
+"year": 2007,
+"authors": [
+[
+"Welch",
+"Ivo"
+],
+[
+"Goyal",
+"Amit"
+]
+],
+"volume": "21",
+"issue": "4",
+"page": "1455-1508",
+"type": "journal-article"
+},
+{
+"q": "Goyal Welch Zafirov 2024 A comprehensive 2022 look at the empirical performance of equity premium prediction",
+"doi": "10.1093/rfs/hhae044",
+"title": "A Comprehensive 2022 Look at the Empirical Performance of Equity Premium Prediction",
+"journal": "The Review of Financial Studies",
+"year": 2024,
+"authors": [
+[
+"Goyal",
+"Amit"
+],
+[
+"Welch",
+"Ivo"
+],
+[
+"Zafirov",
+"Athanasse"
+]
+],
+"volume": "37",
+"issue": "11",
+"page": "3490-3557",
+"type": "journal-article"
+},
+{
+"q": "Campbell Thompson 2008 Predicting excess stock returns out of sample: Can anything beat the historical average",
+"doi": "10.1093/rfs/hhm055",
+"title": "Predicting Excess Stock Returns Out of Sample: Can Anything Beat the Historical Average?",
+"journal": "Review of Financial Studies",
+"year": 2007,
+"authors": [
+[
+"Campbell",
+"John Y."
+],
+[
+"Thompson",
+"Samuel B."
+]
+],
+"volume": "21",
+"issue": "4",
+"page": "1509-1531",
+"type": "journal-article"
+},
+{
+"q": "Clark West 2007 Approximately normal tests for equal predictive accuracy in nested models",
+"doi": "10.1016/j.jeconom.2006.05.023",
+"title": "Approximately normal tests for equal predictive accuracy in nested models",
+"journal": "Journal of Econometrics",
+"year": 2007,
+"authors": [
+[
+"Clark",
+"Todd E."
+],
+[
+"West",
+"Kenneth D."
+]
+],
+"volume": "138",
+"issue": "1",
+"page": "291-311",
+"type": "journal-article"
+},
+{
+"q": "Diebold Mariano 1995 Comparing predictive accuracy",
+"doi": "10.1515/9780691219585-021",
+"title": "19. Comparing Predictive Accuracy",
+"journal": "Business Cycles",
+"year": 1999,
+"authors": [
+[
+"Diebold",
+"Francis"
+],
+[
+"Mariano",
+"Roberto"
+]
+],
+"volume": null,
+"issue": null,
+"page": "387-412",
+"type": "book-chapter"
+},
+{
+"q": "Giacomini Rossi 2010 Forecast comparisons in unstable environments",
+"doi": "10.1002/jae.1177",
+"title": "Forecast comparisons in unstable environments",
+"journal": "Journal of Applied Econometrics",
+"year": 2010,
+"authors": [
+[
+"Giacomini",
+"Raffaella"
+],
+[
+"Rossi",
+"Barbara"
+]
+],
+"volume": "25",
+"issue": "4",
+"page": "595-620",
+"type": "journal-article"
+},
+{
+"q": "Rapach Strauss Zhou 2010 Out-of-sample equity premium prediction: Combination forecasts and links to the real economy",
+"doi": "10.1093/rfs/hhp063",
+"title": "Out-of-Sample Equity Premium Prediction: Combination Forecasts and Links to the Real Economy",
+"journal": "Review of Financial Studies",
+"year": 2009,
+"authors": [
+[
+"Rapach",
+"David E."
+],
+[
+"Strauss",
+"Jack K."
+],
+[
+"Zhou",
+"Guofu"
+]
+],
+"volume": "23",
+"issue": "2",
+"page": "821-862",
+"type": "journal-article"
+},
+{
+"q": "Gu Kelly Xiu 2020 Empirical asset pricing via machine learning",
+"doi": "10.2139/ssrn.3281018",
+"title": "Empirical Asset Pricing via Machine Learning",
+"journal": "SSRN Electronic Journal",
+"year": 2018,
+"authors": [
+[
+"Gu",
+"Shihao"
+],
+[
+"Kelly",
+"Bryan T."
+],
+[
+"Xiu",
+"Dacheng"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article"
+},
+{
+"q": "Kelly Malamud Zhou 2024 The virtue of complexity in return prediction",
+"doi": "10.1111/jofi.13298",
+"title": "The Virtue of Complexity in Return Prediction",
+"journal": "The Journal of Finance",
+"year": 2023,
+"authors": [
+[
+"KELLY",
+"BRYAN"
+],
+[
+"MALAMUD",
+"SEMYON"
+],
+[
+"ZHOU",
+"KANGYING"
+]
+],
+"volume": "79",
+"issue": "1",
+"page": "459-503",
+"type": "journal-article"
+},
+{
+"q": "Bailey Borwein Lopez de Prado Zhu 2017 The probability of backtest overfitting Journal of Computational Finance",
+"doi": "10.21314/jcf.2016.322",
+"title": "The probability of backtest overfitting",
+"journal": "The Journal of Computational Finance",
+"year": 2016,
+"authors": [
+[
+"Bailey",
+"David"
+],
+[
+"Borwein",
+"Jonathan"
+],
+[
+"L\u00f3pez de Prado",
+"Marcos"
+],
+[
+"Zhu",
+"Qiji Jim"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article"
+},
+{
+"q": "Bailey Lopez de Prado 2014 The deflated Sharpe ratio: correcting for selection bias, backtest overfitting and non-normality",
+"doi": "10.3905/pa.2014.2.3.089",
+"title": "Practical Applications of The Deflated Sharpe Ratio:<i>Correcting for Selection Bias, Backtest Overfitting, and Non-Normality</i>The Deflated Sharpe Ratio:<i>Correcting for Selection Bias, Backtest Overfitting, and Non-Normality</i>David H. Bailey Marcos L\u00f3pez de Prado",
+"journal": "Practical Applications",
+"year": 2014,
+"authors": [
+[
+"Cathy",
+"Scott"
+]
+],
+"volume": "2",
+"issue": "3",
+"page": "1-4",
+"type": "journal-article"
+},
+{
+"q": "Harvey Liu Zhu 2016 ... and the cross-section of expected returns",
+"doi": "10.1093/rfs/hhv059",
+"title": "\u2026 and the Cross-Section of Expected Returns",
+"journal": "Review of Financial Studies",
+"year": 2015,
+"authors": [
+[
+"Harvey",
+"Campbell R."
+],
+[
+"Liu",
+"Yan"
+],
+[
+"Zhu",
+"Heqing"
+]
+],
+"volume": "29",
+"issue": "1",
+"page": "5-68",
+"type": "journal-article"
+},
+{
+"q": "Harvey Liu 2015 Backtesting Journal of Portfolio Management",
+"doi": "10.3905/jpm.2015.42.1.013",
+"title": "Backtesting",
+"journal": "The Journal of Portfolio Management",
+"year": 2015,
+"authors": [
+[
+"Harvey",
+"Campbell R."
+],
+[
+"Liu",
+"Yan"
+]
+],
+"volume": "42",
+"issue": "1",
+"page": "13-28",
+"type": "journal-article"
+},
+{
+"q": "Hou Xue Zhang 2020 Replicating anomalies",
+"doi": "10.2139/ssrn.2961979",
+"title": "Replicating Anomalies",
+"journal": "SSRN Electronic Journal",
+"year": 2017,
+"authors": [
+[
+"Hou",
+"Kewei"
+],
+[
+"Xue",
+"Chen"
+],
+[
+"Zhang",
+"Lu"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article"
+},
+{
+"q": "McLean Pontiff 2016 Does academic research destroy stock return predictability",
+"doi": "10.2139/ssrn.2018687",
+"title": "Does Academic Research Destroy Stock Return Predictability?",
+"journal": "SSRN Electronic Journal",
+"year": 2012,
+"authors": [
+[
+"McLean",
+"R. David"
+],
+[
+"Pontiff",
+"Jeffrey E."
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article"
+},
+{
+"q": "Jensen Kelly Pedersen 2023 Is there a replication crisis in finance",
+"doi": "10.1111/jofi.13249",
+"title": "Is There a Replication Crisis in Finance?",
+"journal": "The Journal of Finance",
+"year": 2023,
+"authors": [
+[
+"JENSEN",
+"THEIS INGERSLEV"
+],
+[
+"KELLY",
+"BRYAN"
+],
+[
+"PEDERSEN",
+"LASSE HEJE"
+]
+],
+"volume": "78",
+"issue": "5",
+"page": "2465-2518",
+"type": "journal-article"
+},
+{
+"q": "Pesaran Timmermann 1995 Predictability of stock returns: Robustness and economic significance",
+"doi": "10.1111/j.1540-6261.1995.tb04055.x",
+"title": "Predictability of Stock Returns: Robustness and Economic Significance",
+"journal": "The Journal of Finance",
+"year": 1995,
+"authors": [
+[
+"PESARAN",
+"M. HASHEM"
+],
+[
+"TIMMERMANN",
+"ALLAN"
+]
+],
+"volume": "50",
+"issue": "4",
+"page": "1201-1228",
+"type": "journal-article"
+},
+{
+"q": "Pesaran Timmermann 2007 Selection of estimation window in the presence of breaks",
+"doi": "10.1016/j.jeconom.2006.03.010",
+"title": "Selection of estimation window in the presence of breaks",
+"journal": "Journal of Econometrics",
+"year": 2007,
+"authors": [
+[
+"Pesaran",
+"M. Hashem"
+],
+[
+"Timmermann",
+"Allan"
+]
+],
+"volume": "137",
+"issue": "1",
+"page": "134-161",
+"type": "journal-article"
+},
+{
+"q": "Timmermann 2008 Elusive return predictability International Journal of Forecasting",
+"doi": "10.1016/j.ijforecast.2007.07.008",
+"title": "Elusive return predictability",
+"journal": "International Journal of Forecasting",
+"year": 2008,
+"authors": [
+[
+"Timmermann",
+"Allan"
+]
+],
+"volume": "24",
+"issue": "1",
+"page": "1-18",
+"type": "journal-article"
+},
+{
+"q": "Paye Timmermann 2006 Instability of return prediction models Journal of Empirical Finance",
+"doi": "10.1016/j.jempfin.2005.11.001",
+"title": "Instability of return prediction models",
+"journal": "Journal of Empirical Finance",
+"year": 2006,
+"authors": [
+[
+"Paye",
+"Bradley S."
+],
+[
+"Timmermann",
+"Allan"
+]
+],
+"volume": "13",
+"issue": "3",
+"page": "274-315",
+"type": "journal-article"
+},
+{
+"q": "Lettau Van Nieuwerburgh 2008 Reconciling the return predictability evidence",
+"doi": "10.1093/rfs/hhm074",
+"title": "Reconciling the Return Predictability Evidence",
+"journal": "Review of Financial Studies",
+"year": 2007,
+"authors": [
+[
+"Lettau",
+"Martin"
+],
+[
+"Van Nieuwerburgh",
+"Stijn"
+]
+],
+"volume": "21",
+"issue": "4",
+"page": "1607-1652",
+"type": "journal-article"
+},
+{
+"q": "Henkel Martin Nardari 2011 Time-varying short-horizon predictability",
+"doi": "10.1016/j.jfineco.2010.09.008",
+"title": "Time-varying short-horizon predictability\u2606",
+"journal": "Journal of Financial Economics",
+"year": 2011,
+"authors": [
+[
+"Henkel",
+"Sam James"
+],
+[
+"Martin",
+"J. Spencer"
+],
+[
+"Nardari",
+"Federico"
+]
+],
+"volume": "99",
+"issue": "3",
+"page": "560-580",
+"type": "journal-article"
+},
+{
+"q": "Dangl Halling 2012 Predictive regressions with time-varying coefficients",
+"doi": "10.1016/j.jfineco.2012.04.003",
+"title": "Predictive regressions with time-varying coefficients",
+"journal": "Journal of Financial Economics",
+"year": 2012,
+"authors": [
+[
+"Dangl",
+"Thomas"
+],
+[
+"Halling",
+"Michael"
+]
+],
+"volume": "106",
+"issue": "1",
+"page": "157-181",
+"type": "journal-article"
+},
+{
+"q": "Farmer Schmidt Timmermann 2023 Pockets of predictability Journal of Finance",
+"doi": "10.1111/jofi.13229",
+"title": "Pockets of Predictability",
+"journal": "The Journal of Finance",
+"year": 2023,
+"authors": [
+[
+"FARMER",
+"LELAND E."
+],
+[
+"SCHMIDT",
+"LAWRENCE"
+],
+[
+"TIMMERMANN",
+"ALLAN"
+]
+],
+"volume": "78",
+"issue": "3",
+"page": "1279-1341",
+"type": "journal-article"
+},
+{
+"q": "Kaufman Rosset Perlich Stitelman 2012 Leakage in data mining: Formulation, detection, and avoidance",
+"doi": "10.1145/2382577.2382579",
+"title": "Leakage in data mining",
+"journal": "ACM Transactions on Knowledge Discovery from Data",
+"year": 2012,
+"authors": [
+[
+"Kaufman",
+"Shachar"
+],
+[
+"Rosset",
+"Saharon"
+],
+[
+"Perlich",
+"Claudia"
+],
+[
+"Stitelman",
+"Ori"
+]
+],
+"volume": "6",
+"issue": "4",
+"page": "1-21",
+"type": "journal-article"
+},
+{
+"q": "Kapoor Narayanan 2023 Leakage and the reproducibility crisis in machine-learning-based science Patterns",
+"doi": "10.1016/j.patter.2023.100804",
+"title": "Leakage and the reproducibility crisis in machine-learning-based science",
+"journal": "Patterns",
+"year": 2023,
+"authors": [
+[
+"Kapoor",
+"Sayash"
+],
+[
+"Narayanan",
+"Arvind"
+]
+],
+"volume": "4",
+"issue": "9",
+"page": "100804",
+"type": "journal-article"
+},
+{
+"q": "Cerqueira Torgo Mozetic 2020 Evaluating time series forecasting models: an empirical study on performance estimation methods",
+"doi": "10.1007/s10994-020-05910-7",
+"title": "Evaluating time series forecasting models: an empirical study on performance estimation methods",
+"journal": "Machine Learning",
+"year": 2020,
+"authors": [
+[
+"Cerqueira",
+"Vitor"
+],
+[
+"Torgo",
+"Luis"
+],
+[
+"Mozeti\u010d",
+"Igor"
+]
+],
+"volume": "109",
+"issue": "11",
+"page": "1997-2028",
+"type": "journal-article"
+},
+{
+"q": "Bergmeir Hyndman Koo 2018 A note on the validity of cross-validation for evaluating autoregressive time series prediction",
+"doi": "10.1016/j.csda.2017.11.003",
+"title": "A note on the validity of cross-validation for evaluating autoregressive time series prediction",
+"journal": "Computational Statistics &amp; Data Analysis",
+"year": 2018,
+"authors": [
+[
+"Bergmeir",
+"Christoph"
+],
+[
+"Hyndman",
+"Rob J."
+],
+[
+"Koo",
+"Bonsoo"
+]
+],
+"volume": "120",
+"issue": null,
+"page": "70-83",
+"type": "journal-article"
+},
+{
+"q": "Bergmeir Benitez 2012 On the use of cross-validation for time series predictor evaluation",
+"doi": "10.1016/j.ins.2011.12.028",
+"title": "On the use of cross-validation for time series predictor evaluation",
+"journal": "Information Sciences",
+"year": 2012,
+"authors": [
+[
+"Bergmeir",
+"Christoph"
+],
+[
+"Ben\u00edtez",
+"Jos\u00e9 M."
+]
+],
+"volume": "191",
+"issue": null,
+"page": "192-213",
+"type": "journal-article"
+},
+{
+"q": "Fischer Krauss 2018 Deep learning with long short-term memory networks for financial market predictions",
+"doi": "10.1016/j.ejor.2017.11.054",
+"title": "Deep learning with long short-term memory networks for financial market predictions",
+"journal": "European Journal of Operational Research",
+"year": 2018,
+"authors": [
+[
+"Fischer",
+"Thomas"
+],
+[
+"Krauss",
+"Christopher"
+]
+],
+"volume": "270",
+"issue": "2",
+"page": "654-669",
+"type": "journal-article"
+},
+{
+"q": "Krauss Do Huck 2017 Deep neural networks, gradient-boosted trees, random forests: Statistical arbitrage on the S&P 500",
+"doi": "10.1016/j.ejor.2016.10.031",
+"title": "Deep neural networks, gradient-boosted trees, random forests: Statistical arbitrage on the S&amp;P 500",
+"journal": "European Journal of Operational Research",
+"year": 2017,
+"authors": [
+[
+"Krauss",
+"Christopher"
+],
+[
+"Do",
+"Xuan Anh"
+],
+[
+"Huck",
+"Nicolas"
+]
+],
+"volume": "259",
+"issue": "2",
+"page": "689-702",
+"type": "journal-article"
+},
+{
+"q": "Arnott Harvey Markowitz 2019 A backtesting protocol in the era of machine learning",
+"doi": "10.3905/jfds.2019.1.064",
+"title": "A Backtesting Protocol in the Era of Machine Learning",
+"journal": "The Journal of Financial Data Science",
+"year": 2019,
+"authors": [
+[
+"Arnott",
+"Rob"
+],
+[
+"Harvey",
+"Campbell R."
+],
+[
+"Markowitz",
+"Harry"
+]
+],
+"volume": "1",
+"issue": "1",
+"page": "64-74",
+"type": "journal-article"
+},
+{
+"q": "Avramov Cheng Metzker 2023 Machine learning vs. economic restrictions: Evidence from stock return predictability",
+"doi": "10.1287/mnsc.2022.4449",
+"title": "Machine Learning vs. Economic Restrictions: Evidence from Stock Return Predictability",
+"journal": "Management Science",
+"year": 2023,
+"authors": [
+[
+"Avramov",
+"Doron"
+],
+[
+"Cheng",
+"Si"
+],
+[
+"Metzker",
+"Lior"
+]
+],
+"volume": "69",
+"issue": "5",
+"page": "2587-2619",
+"type": "journal-article"
+},
+{
+"q": "White 2000 A reality check for data snooping Econometrica",
+"doi": "10.1111/1468-0262.00152",
+"title": "A Reality Check for Data Snooping",
+"journal": "Econometrica",
+"year": 2000,
+"authors": [
+[
+"White",
+"Halbert"
+]
+],
+"volume": "68",
+"issue": "5",
+"page": "1097-1126",
+"type": "journal-article"
+},
+{
+"q": "Hansen 2005 A test for superior predictive ability",
+"doi": "10.1198/073500105000000063",
+"title": "A Test for Superior Predictive Ability",
+"journal": "Journal of Business &amp; Economic Statistics",
+"year": 2005,
+"authors": [
+[
+"Hansen",
+"Peter Reinhard"
+]
+],
+"volume": "23",
+"issue": "4",
+"page": "365-380",
+"type": "journal-article"
+},
+{
+"q": "Hansen Lunde Nason 2011 The model confidence set",
+"doi": "10.1046/j.0305-9049.2003.00086.x",
+"title": "Choosing the Best Volatility Models: The Model Confidence Set Approach*",
+"journal": "Oxford Bulletin of Economics and Statistics",
+"year": 2003,
+"authors": [
+[
+"Hansen",
+"Peter Reinhard"
+],
+[
+"Lunde",
+"Asger"
+],
+[
+"Nason",
+"James M."
+]
+],
+"volume": "65",
+"issue": "s1",
+"page": "839-861",
+"type": "journal-article"
+},
+{
+"q": "Sullivan Timmermann White 1999 Data-snooping, technical trading rule performance, and the bootstrap",
+"doi": "10.1111/0022-1082.00163",
+"title": "Data\u2010Snooping, Technical Trading Rule Performance, and the Bootstrap",
+"journal": "The Journal of Finance",
+"year": 1999,
+"authors": [
+[
+"Sullivan",
+"Ryan"
+],
+[
+"Timmermann",
+"Allan"
+],
+[
+"White",
+"Halbert"
+]
+],
+"volume": "54",
+"issue": "5",
+"page": "1647-1691",
+"type": "journal-article"
+},
+{
+"q": "Lo 2002 The statistics of Sharpe ratios Financial Analysts Journal",
+"doi": "10.2469/faj.v58.n4.2453",
+"title": "The Statistics of Sharpe Ratios",
+"journal": "Financial Analysts Journal",
+"year": 2002,
+"authors": [
+[
+"Lo",
+"Andrew W."
+]
+],
+"volume": "58",
+"issue": "4",
+"page": "36-52",
+"type": "journal-article"
+},
+{
+"q": "Lo MacKinlay 1990 Data-snooping biases in tests of financial asset pricing models",
+"doi": "10.1093/rfs/3.3.431",
+"title": "Data-Snooping Biases in Tests of Financial Asset Pricing Models",
+"journal": "Review of Financial Studies",
+"year": 1990,
+"authors": [
+[
+"Lo",
+"Andrew W."
+],
+[
+"MacKinlay",
+"A. Craig"
+]
+],
+"volume": "3",
+"issue": "3",
+"page": "431-467",
+"type": "journal-article"
+},
+{
+"q": "Novy-Marx 2016 Testing strategies based on multiple signals",
+"doi": "10.3386/w21329",
+"title": "Backtesting Strategies Based on Multiple Signals",
+"journal": "",
+"year": 2015,
+"authors": [
+[
+"Novy-Marx",
+"Robert"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "report"
+},
+{
+"q": "Chen Zimmermann 2022 Open source cross-sectional asset pricing Critical Finance Review",
+"doi": "10.1561/104.00000112",
+"title": "Open Source Cross-Sectional Asset Pricing",
+"journal": "Critical Finance Review",
+"year": 2022,
+"authors": [
+[
+"Y. Chen",
+"Andrew"
+],
+[
+"Zimmermann",
+"Tom"
+]
+],
+"volume": "11",
+"issue": "2",
+"page": "207-264",
+"type": "journal-article"
+},
+{
+"q": "Leung Lohre Mischlich Shea Stroh 2021 The promises and pitfalls of machine learning for predicting stock returns Journal of Financial Data Science",
+"doi": "10.3905/jfds.2021.1.062",
+"title": "The Promises and Pitfalls of Machine Learning for Predicting Stock Returns",
+"journal": "The Journal of Financial Data Science",
+"year": 2021,
+"authors": [
+[
+"Leung",
+"Edward"
+],
+[
+"Lohre",
+"Harald"
+],
+[
+"Mischlich",
+"David"
+],
+[
+"Shea",
+"Yifei"
+],
+[
+"Stroh",
+"Maximilian"
+]
+],
+"volume": "3",
+"issue": "2",
+"page": "21-50",
+"type": "journal-article"
+},
+{
+"q": "Sezer Gudelek Ozbayoglu 2020 Financial time series forecasting with deep learning: A systematic literature review",
+"doi": "10.1016/j.asoc.2020.106181",
+"title": "Financial time series forecasting with deep learning : A systematic literature review: 2005\u20132019",
+"journal": "Applied Soft Computing",
+"year": 2020,
+"authors": [
+[
+"Sezer",
+"Omer Berat"
+],
+[
+"Gudelek",
+"Mehmet Ugur"
+],
+[
+"Ozbayoglu",
+"Ahmet Murat"
+]
+],
+"volume": "90",
+"issue": null,
+"page": "106181",
+"type": "journal-article"
+},
+{
+"q": "Kumbure Lohrmann Luukka Porras 2022 Machine learning techniques and data for stock market forecasting: A literature review Expert Systems with Applications",
+"doi": "10.1016/j.eswa.2022.116659",
+"title": "Machine learning techniques and data for stock market forecasting: A literature review",
+"journal": "Expert Systems with Applications",
+"year": 2022,
+"authors": [
+[
+"Kumbure",
+"Mahinda Mailagaha"
+],
+[
+"Lohrmann",
+"Christoph"
+],
+[
+"Luukka",
+"Pasi"
+],
+[
+"Porras",
+"Jari"
+]
+],
+"volume": "197",
+"issue": null,
+"page": "116659",
+"type": "journal-article"
+},
+{
+"q": "Henrique Sobreiro Kimura 2019 Literature review: Machine learning techniques applied to financial market prediction",
+"doi": "10.1016/j.eswa.2019.01.012",
+"title": "Literature review: Machine learning techniques applied to financial market prediction",
+"journal": "Expert Systems with Applications",
+"year": 2019,
+"authors": [
+[
+"Henrique",
+"Bruno Miranda"
+],
+[
+"Sobreiro",
+"Vinicius Amorim"
+],
+[
+"Kimura",
+"Herbert"
+]
+],
+"volume": "124",
+"issue": null,
+"page": "226-251",
+"type": "journal-article"
+},
+{
+"q": "Peng de Moraes Souza 2024 Chaos, overfitting and equilibrium: To what extent can machine learning beat the financial market",
+"doi": "10.1016/j.irfa.2024.103474",
+"title": "Chaos, overfitting and equilibrium: To what extent can machine learning beat the financial market?",
+"journal": "International Review of Financial Analysis",
+"year": 2024,
+"authors": [
+[
+"Peng",
+"Yaohao"
+],
+[
+"de Moraes Souza",
+"Jo\u00e3o Gabriel"
+]
+],
+"volume": "95",
+"issue": null,
+"page": "103474",
+"type": "journal-article"
+},
+{
+"q": "Xu Liu 2024 Forecasting the equity premium: can machine learning beat the historical average Quantitative Finance",
+"doi": "10.1080/14697688.2024.2409278",
+"title": "Forecasting the equity premium: can machine learning beat the historical average?",
+"journal": "Quantitative Finance",
+"year": 2024,
+"authors": [
+[
+"Xu",
+"Xingfu"
+],
+[
+"Liu",
+"Wei-han"
+]
+],
+"volume": "24",
+"issue": "10",
+"page": "1445-1461",
+"type": "journal-article"
+},
+{
+"q": "Malladi 2026 Regime vs. shock: A machine learning approach to the market timing puzzle",
+"doi": "10.1016/j.irfa.2026.105252",
+"title": "Regime vs. shock: A machine learning approach to the market timing puzzle",
+"journal": "International Review of Financial Analysis",
+"year": 2026,
+"authors": [
+[
+"Malladi",
+"Rama K."
+]
+],
+"volume": "117",
+"issue": null,
+"page": "105252",
+"type": "journal-article"
+},
+{
+"q": "Croushore Stark 2001 A real-time data set for macroeconomists",
+"doi": "10.1016/s0304-4076(01)00072-0",
+"title": "A real-time data set for macroeconomists",
+"journal": "Journal of Econometrics",
+"year": 2001,
+"authors": [
+[
+"Croushore",
+"Dean"
+],
+[
+"Stark",
+"Tom"
+]
+],
+"volume": "105",
+"issue": "1",
+"page": "111-130",
+"type": "journal-article"
+},
+{
+"q": "Hodrick Prescott 1997 Postwar U.S. business cycles: An empirical investigation",
+"doi": "10.4324/9780203070710.pt8",
+"title": "Postwar U.S. Business Cycles",
+"journal": "Real Business Cycles",
+"year": 1998,
+"authors": [
+[
+"Hodrick",
+"Robert"
+],
+[
+"Prescott",
+"Edward"
+]
+],
+"volume": null,
+"issue": null,
+"page": "593-608",
+"type": "book-chapter"
+},
+{
+"q": "Hamilton 2018 Why you should never use the Hodrick-Prescott filter",
+"doi": "10.1162/rest_a_00706",
+"title": "Why You Should Never Use the Hodrick-Prescott Filter",
+"journal": "The Review of Economics and Statistics",
+"year": 2018,
+"authors": [
+[
+"Hamilton",
+"James D."
+]
+],
+"volume": "100",
+"issue": "5",
+"page": "831-843",
+"type": "journal-article"
+},
+{
+"q": "Neely Rapach Tu Zhou 2014 Forecasting the equity risk premium: The role of technical indicators",
+"doi": "10.2139/ssrn.1787554",
+"title": "Forecasting the Equity Risk Premium: The Role of Technical Indicators",
+"journal": "SSRN Electronic Journal",
+"year": 2011,
+"authors": [
+[
+"Neely",
+"Christopher J."
+],
+[
+"Rapach",
+"David"
+],
+[
+"Tu",
+"Jun"
+],
+[
+"Zhou",
+"Guofu"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article"
+},
+{
+"q": "Ang Bekaert 2007 Stock return predictability: Is it there",
+"doi": "10.1093/rfs/hhl021",
+"title": "Stock Return Predictability: Is it There?",
+"journal": "Review of Financial Studies",
+"year": 2006,
+"authors": [
+[
+"Ang",
+"Andrew"
+],
+[
+"Bekaert",
+"Geert"
+]
+],
+"volume": "20",
+"issue": "3",
+"page": "651-707",
+"type": "journal-article"
+},
+{
+"q": "Goyal Welch 2003 Predicting the equity premium with dividend ratios",
+"doi": "10.1287/mnsc.49.5.639.15149",
+"title": "Predicting the Equity Premium with Dividend Ratios",
+"journal": "Management Science",
+"year": 2003,
+"authors": [
+[
+"Goyal",
+"Amit"
+],
+[
+"Welch",
+"Ivo"
+]
+],
+"volume": "49",
+"issue": "5",
+"page": "639-654",
+"type": "journal-article"
+},
+{
+"q": "Inoue Kilian 2005 In-sample or out-of-sample tests of predictability: Which one should we use",
+"doi": "10.1081/etc-200040785",
+"title": "In-Sample or Out-of-Sample Tests of Predictability: Which One Should We Use?",
+"journal": "Econometric Reviews",
+"year": 2005,
+"authors": [
+[
+"Inoue",
+"Atsushi"
+],
+[
+"Kilian",
+"Lutz"
+]
+],
+"volume": "23",
+"issue": "4",
+"page": "371-402",
+"type": "journal-article"
+},
+{
+"q": "Hansen Timmermann 2015 Equivalence between out-of-sample forecast comparisons and Wald statistics",
+"doi": "10.3982/ecta10581",
+"title": "Equivalence Between Out-of-Sample Forecast Comparisons and Wald Statistics",
+"journal": "Econometrica",
+"year": 2015,
+"authors": [
+[
+"Hansen",
+"Peter Reinhard"
+],
+[
+"Timmermann",
+"Allan"
+]
+],
+"volume": "83",
+"issue": "6",
+"page": "2485-2505",
+"type": "journal-article"
+},
+{
+"q": "Moskowitz Grinblatt 1999 Do industries explain momentum",
+"doi": "10.1111/0022-1082.00146",
+"title": "Do Industries Explain Momentum?",
+"journal": "The Journal of Finance",
+"year": 1999,
+"authors": [
+[
+"Moskowitz",
+"Tobias J."
+],
+[
+"Grinblatt",
+"Mark"
+]
+],
+"volume": "54",
+"issue": "4",
+"page": "1249-1290",
+"type": "journal-article"
+},
+{
+"q": "Jegadeesh Titman 1993 Returns to buying winners and selling losers",
+"doi": "10.1111/j.1540-6261.1993.tb04702.x",
+"title": "Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency",
+"journal": "The Journal of Finance",
+"year": 1993,
+"authors": [
+[
+"JEGADEESH",
+"NARASIMHAN"
+],
+[
+"TITMAN",
+"SHERIDAN"
+]
+],
+"volume": "48",
+"issue": "1",
+"page": "65-91",
+"type": "journal-article"
+},
+{
+"q": "Nagel 2025 Seemingly virtuous complexity in return prediction",
+"doi": "10.2139/ssrn.5386615",
+"title": "Seemingly Virtuous Complexity in Return Prediction",
+"journal": "SSRN Electronic Journal",
+"year": 2025,
+"authors": [
+[
+"Nagel",
+"Stefan"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article"
+},
+{
+"q": "Lopez-Lira Tang Zhu 2025 The memorization problem: Can we trust LLMs' economic forecasts",
+"doi": "10.1108/eb018229",
+"title": "ECONOMIC FORECASTS \u2014 We need them, but can we trust them?",
+"journal": "Retail and Distribution Management",
+"year": 1984,
+"authors": [
+[
+"Eliot",
+"Stuart"
+]
+],
+"volume": "12",
+"issue": "3",
+"page": "8-11",
+"type": "journal-article"
+},
+{
+"q": "Glasserman Lin 2024 Assessing look-ahead bias in stock return predictions generated by GPT sentiment analysis",
+"doi": "10.3905/jfds.2023.1.143",
+"title": "Assessing Look-Ahead Bias in Stock Return Predictions Generated by GPT Sentiment Analysis",
+"journal": "The Journal of Financial Data Science",
+"year": 2023,
+"authors": [
+[
+"Glasserman",
+"Paul"
+],
+[
+"Lin",
+"Caden"
+]
+],
+"volume": "6",
+"issue": "1",
+"page": "25-42",
+"type": "journal-article"
+},
+{
+"q": "Shapley 1953 A value for n-person games",
+"doi": "10.1515/9781400881970-018",
+"title": "17. A Value for n-Person Games",
+"journal": "Contributions to the Theory of Games (AM-28), Volume II",
+"year": 1953,
+"authors": [
+[
+"Shapley",
+"L. S."
+]
+],
+"volume": null,
+"issue": null,
+"page": "307-318",
+"type": "book-chapter"
+},
+{
+"q": "Lundberg Lee 2017 A unified approach to interpreting model predictions",
+"doi": "10.4324/9781315789439-7",
+"title": "Unified Model of Knowledge Acquisition and Experimental Predictions",
+"journal": "Constructive Knowledge Acquisition",
+"year": 2019,
+"authors": [
+[
+"Schmalhofer",
+"Franz"
+]
+],
+"volume": null,
+"issue": null,
+"page": "107-130",
+"type": "book-chapter"
+},
+{
+"q": "Ke Meng Finley 2017 LightGBM: A highly efficient gradient boosting decision tree",
+"doi": "10.1007/s11053-023-10249-6",
+"title": "A Novel Scheme for Mapping of MVT-Type Pb\u2013Zn Prospectivity: LightGBM, a Highly Efficient Gradient Boosting Decision Tree Machine Learning Algorithm",
+"journal": "Natural Resources Research",
+"year": 2023,
+"authors": [
+[
+"Hajihosseinlou",
+"Mahsa"
+],
+[
+"Maghsoudi",
+"Abbas"
+],
+[
+"Ghezelbash",
+"Reza"
+]
+],
+"volume": "32",
+"issue": "6",
+"page": "2417-2438",
+"type": "journal-article"
+},
+{
+"q": "Kozak Nagel Santosh 2020 Shrinking the cross-section",
+"doi": "10.1016/j.jfineco.2019.06.008",
+"title": "Shrinking the cross-section",
+"journal": "Journal of Financial Economics",
+"year": 2020,
+"authors": [
+[
+"Kozak",
+"Serhiy"
+],
+[
+"Nagel",
+"Stefan"
+],
+[
+"Santosh",
+"Shrihari"
+]
+],
+"volume": "135",
+"issue": "2",
+"page": "271-292",
+"type": "journal-article"
+},
+{
+"q": "Bianchi Buchner Tamoni 2021 Bond risk premiums with machine learning",
+"doi": "10.1093/rfs/hhaa062",
+"title": "Bond Risk Premiums with Machine Learning",
+"journal": "The Review of Financial Studies",
+"year": 2020,
+"authors": [
+[
+"Bianchi",
+"Daniele"
+],
+[
+"B\u00fcchner",
+"Matthias"
+],
+[
+"Tamoni",
+"Andrea"
+]
+],
+"volume": "34",
+"issue": "2",
+"page": "1046-1089",
+"type": "journal-article"
+},
+{
+"q": "Cakici Fieberg Metko Zaremba 2024 Do anomalies really predict market returns? New data and new evidence Review of Finance",
+"doi": "10.1093/rof/rfad025",
+"title": "Do Anomalies Really Predict Market Returns? New Data and New Evidence",
+"journal": "Review of Finance",
+"year": 2023,
+"authors": [
+[
+"Cakici",
+"Nusret"
+],
+[
+"Fieberg",
+"Christian"
+],
+[
+"Metko",
+"Daniel"
+],
+[
+"Zaremba",
+"Adam"
+]
+],
+"volume": "28",
+"issue": "1",
+"page": "1-44",
+"type": "journal-article"
+},
+{
+"q": "Dong Li Rapach Zhou 2022 Anomalies and the expected market return Journal of Finance",
+"doi": "10.1111/jofi.13099",
+"title": "Anomalies and the Expected Market Return",
+"journal": "The Journal of Finance",
+"year": 2021,
+"authors": [
+[
+"DONG",
+"XI"
+],
+[
+"LI",
+"YAN"
+],
+[
+"RAPACH",
+"DAVID E."
+],
+[
+"ZHOU",
+"GUOFU"
+]
+],
+"volume": "77",
+"issue": "1",
+"page": "639-681",
+"type": "journal-article"
+},
+{
+"q": "Politis Romano 1994 The stationary bootstrap",
+"doi": "10.1080/01621459.1994.10476870",
+"title": "The Stationary Bootstrap",
+"journal": "Journal of the American Statistical Association",
+"year": 1994,
+"authors": [
+[
+"Politis",
+"Dimitris N."
+],
+[
+"Romano",
+"Joseph P."
+]
+],
+"volume": "89",
+"issue": "428",
+"page": "1303-1313",
+"type": "journal-article"
+},
+{
+"q": "Newey West 1987 A simple positive semi-definite heteroskedasticity and autocorrelation consistent covariance matrix",
+"doi": "10.2307/1913610",
+"title": "A Simple, Positive Semi-Definite, Heteroskedasticity and Autocorrelation Consistent Covariance Matrix",
+"journal": "Econometrica",
+"year": 1987,
+"authors": [
+[
+"Newey",
+"Whitney K."
+],
+[
+"West",
+"Kenneth D."
+]
+],
+"volume": "55",
+"issue": "3",
+"page": "703",
+"type": "journal-article"
+},
+{
+"q": "Ledoit Wolf 2008 Robust performance hypothesis testing with the Sharpe ratio",
+"doi": "10.1016/j.jempfin.2008.03.002",
+"title": "Robust performance hypothesis testing with the Sharpe ratio",
+"journal": "Journal of Empirical Finance",
+"year": 2008,
+"authors": [
+[
+"Ledoit",
+"Oliver"
+],
+[
+"Wolf",
+"Michael"
+]
+],
+"volume": "15",
+"issue": "5",
+"page": "850-859",
+"type": "journal-article"
+},
+{
+"q": "Wiecki Campbell Lent Stauth 2016 All that glitters is not gold: Comparing backtest and out-of-sample performance on a large cohort of trading algorithms",
+"doi": "10.2139/ssrn.2745220",
+"title": "All that Glitters Is Not Gold: Comparing Backtest and Out-of-Sample Performance on a Large Cohort of Trading Algorithms",
+"journal": "SSRN Electronic Journal",
+"year": 2016,
+"authors": [
+[
+"Wiecki",
+"Thomas"
+],
+[
+"Lent",
+"Justin"
+],
+[
+"Stauth",
+"Jessica"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "journal-article"
+},
+{
+"q": "Fama French 1993 Common risk factors in the returns on stocks and bonds",
+"doi": "10.1016/0304-405x(93)90023-5",
+"title": "Common risk factors in the returns on stocks and bonds",
+"journal": "Journal of Financial Economics",
+"year": 1993,
+"authors": [
+[
+"Fama",
+"Eugene F."
+],
+[
+"French",
+"Kenneth R."
+]
+],
+"volume": "33",
+"issue": "1",
+"page": "3-56",
+"type": "journal-article"
+},
+{
+"q": "Hastie Tibshirani Friedman Elements of statistical learning",
+"doi": "10.1007/978-0-387-21606-5",
+"title": "The Elements of Statistical Learning",
+"journal": "Springer Series in Statistics",
+"year": 2001,
+"authors": [
+[
+"Hastie",
+"Trevor"
+],
+[
+"Friedman",
+"Jerome"
+],
+[
+"Tibshirani",
+"Robert"
+]
+],
+"volume": null,
+"issue": null,
+"page": null,
+"type": "book"
+},
+{
+"q": "Lopez de Prado 2018 Advances in financial machine learning Wiley",
+"doi": "10.1080/14697688.2019.1703030",
+"title": "Advances in Financial Machine Learning",
+"journal": "Quantitative Finance",
+"year": 2020,
+"authors": [
+[
+"Schwendner",
+"Peter"
+]
+],
+"volume": "20",
+"issue": "2",
+"page": "189-190",
+"type": "journal-article"
+},
+{
+"q": "Tashman 2000 Out-of-sample tests of forecasting accuracy: an analysis and review International Journal of Forecasting",
+"doi": "10.1016/s0169-2070(00)00065-0",
+"title": "Out-of-sample tests of forecasting accuracy: an analysis and review",
+"journal": "International Journal of Forecasting",
+"year": 2000,
+"authors": [
+[
+"Tashman",
+"Leonard J."
+]
+],
+"volume": "16",
+"issue": "4",
+"page": "437-450",
+"type": "journal-article"
+},
+{
+"q": "Roberts Bao Biroli et al 2017 Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure Ecography",
+"doi": "10.1111/ecog.02881",
+"title": "Cross\u2010validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+"journal": "Ecography",
+"year": 2017,
+"authors": [
+[
+"Roberts",
+"David R."
+],
+[
+"Bahn",
+"Volker"
+],
+[
+"Ciuti",
+"Simone"
+],
+[
+"Boyce",
+"Mark S."
+],
+[
+"Elith",
+"Jane"
+],
+[
+"Guillera\u2010Arroita",
+"Gurutzeta"
+],
+[
+"Hauenstein",
+"Severin"
+],
+[
+"Lahoz\u2010Monfort",
+"Jos\u00e9 J."
+],
+[
+"Schr\u00f6der",
+"Boris"
+],
+[
+"Thuiller",
+"Wilfried"
+],
+[
+"Warton",
+"David I."
+],
+[
+"Wintle",
+"Brendan A."
+],
+[
+"Hartig",
+"Florian"
+],
+[
+"Dormann",
+"Carsten F."
+]
+],
+"volume": "40",
+"issue": "8",
+"page": "913-929",
+"type": "journal-article"
+}
+]

@@ -1,0 +1,35 @@
+\section{A point-in-time walk-forward protocol}\label{sec:protocol}
+
+The evidence above suggests that a protocol should spend its effort where inflation is large and where readers cannot detect it from the paper. We therefore propose a point-in-time walk-forward protocol (PIT-WF) with ten requirements grouped by the four channel families of Table~\ref{tab:taxonomy}, and a one-page reporting card (Table~\ref{tab:card}) that lets a referee check each requirement in minutes. Requirements~1--8 remove the channels studied in this paper; 9 and 10 make residual selection visible rather than pretending it is absent.
+
+\begin{enumerate}[label=\textbf{R\arabic*.},leftmargin=2.2em,itemsep=1pt]
+\item \textbf{Timestamp every input at its availability date.} Each feature carries the date at which it could have been observed, including release lags of macro data and the execution delay between signal and trade. A unit test confirms that shifting any feature forward by one period changes the backtest (Section~\ref{sec:resB} shows the magnitude when it does not).
+\item \textbf{One-sided transformations only.} Filters, detrending, seasonal adjustment and imputation use data up to the forecast date. Two-sided filters such as the HP filter are recomputed recursively \citep{hamilton2018}.
+\item \textbf{Fit every pre-processing step inside the training window.} Scaling, screening, dimension reduction, entity statistics and embeddings are estimated on training data and applied unchanged to the test block.
+\item \textbf{Purge and embargo.} Training and validation rows whose label windows overlap a later block are removed \citep{lopezdeprado2018}.
+\item \textbf{Time-ordered validation only.} Hyper-parameters are chosen on a validation block that follows the training block in time; shuffled $K$-fold is not used when labels overlap or features are persistent \citep{bergmeir2018}.
+\item \textbf{Freeze the test period.} The out-of-sample start date, the benchmark, the metric and the model menu are fixed before the test block is evaluated, and recorded with a time stamp (for example in a public repository commit).
+\item \textbf{Count every trial.} The number of configurations evaluated on any data that overlap the test period is reported, and the headline Sharpe ratio is deflated accordingly \citep{bailey2014dsr,harvey2015}.
+\item \textbf{Report net, realistic performance.} Portfolio results include turnover and transaction costs, and statistical results use tests designed for the comparison at hand \citep{clark2007,giacomini2010}.
+\item \textbf{Report the regime profile.} Performance is reported by recession and expansion, by volatility state and by era, together with the share of total gain earned in the best 5\% of periods. Gains that are uniform across all regimes are flagged for audit (Section~\ref{sec:regime}).
+\item \textbf{Run the placebo.} The full pipeline is re-run on data with the predictor--target link destroyed. A pipeline that shows positive out-of-sample skill in the placebo world more often than its nominal test size leaks, whatever its real-data results.
+\end{enumerate}
+
+\begin{table}[t]\centering\small
+\caption{PIT-WF reporting card. Authors fill in the right-hand column; each item maps to a requirement in Section~\ref{sec:protocol} and to channels in Table~\ref{tab:taxonomy}.}\label{tab:card}
+\begin{tabular}{@{}lp{6.3cm}p{2.4cm}p{3.0cm}@{}}\toprule
+Item & Question & Channels & Answer / evidence\\\midrule
+1 & Availability date of each input and execution lag (table in appendix)? & ALIGN, PUB & \\
+2 & Any two-sided filter, smoother or imputation? If so, how is it made one-sided? & HP & \\
+3 & Is every pre-processing step fitted inside the training window? & SCALE, FSEL, ENTITY & \\
+4 & Label horizon, purge and embargo lengths? & CVSHUF & \\
+5 & Validation scheme (dates of each block)? & CVSHUF, TUNE & \\
+6 & Date the test period was frozen; link to time-stamped specification? & TUNE, START & \\
+7 & Number of configurations evaluated; deflated Sharpe ratio; PBO? & TUNE & \\
+8 & Turnover, cost assumption, net Sharpe; forecast-comparison test used? & --- & \\
+9 & Performance by recession/expansion, volatility tercile and era; share of gain in top 5\% of periods? & START, regime & \\
+10 & Placebo result (mean and 95th percentile of the headline metric)? & all & \\\bottomrule
+\end{tabular}
+\end{table}
+
+The protocol is cheap. Most requirements replace a full-sample computation with the same computation on a subset of the data. The two exceptions are recursive filtering (R2), which in Arena A adds less than a minute of CPU time, and the placebo run (R10), which needs to be done only for the configuration that the authors actually report. All experiments in this paper, including the placebo runs, were run on a four-core CPU without a GPU.

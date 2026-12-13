@@ -1,0 +1,19 @@
+\begin{table}[t]\centering\small
+\caption{Arena A: solo effects versus Shapley contributions (percentage points of $R^2_{OS}$). The solo effect switches one channel on with all others off; the Shapley value averages the channel's marginal effect over all combinations of the other channels. Differences indicate interactions.}\label{tab:solo}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+ & \multicolumn{2}{c}{SCALE} & \multicolumn{2}{c}{PUB} & \multicolumn{2}{c}{HP} & \multicolumn{2}{c}{FSEL} & \multicolumn{2}{c}{TUNE}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Model & Solo & Shap. & Solo & Shap. & Solo & Shap. & Solo & Shap. & Solo & Shap.\\\midrule
+OLS (kitchen sink) & 0.00 & 0.00 & -0.46 & -0.24 & -5.83 & -4.21 & 0.26 & 2.29 & 0.00 & 0.00\\
+Ridge & -0.07 & -0.11 & 0.21 & 0.04 & -3.92 & -0.53 & 0.69 & 1.16 & 0.23 & 2.19\\
+Lasso & 0.18 & 0.01 & 0.19 & 0.00 & 0.63 & 0.97 & 0.36 & 0.38 & 0.63 & 0.71\\
+Elastic net & 0.03 & -0.20 & 0.18 & 0.00 & -4.12 & -0.70 & 0.14 & 0.59 & 0.10 & 2.12\\
+PCR & -0.47 & -0.28 & -1.00 & -0.22 & 2.20 & 2.34 & -0.43 & -0.30 & 0.13 & 1.99\\
+Random forest & 0.00 & 0.00 & -0.42 & -0.03 & 1.83 & 2.85 & 0.29 & 1.91 & 0.01 & 0.22\\
+LightGBM & -0.73 & 0.00 & -0.81 & -0.37 & 1.23 & 3.37 & -0.19 & 1.67 & 0.16 & 0.43\\
+MLP & 1.16 & 1.94 & -2.64 & -0.27 & 1.73 & 2.31 & -5.20 & -5.05 & 0.23 & 3.15\\
+Combination & 0.00 & 0.00 & -0.09 & -0.04 & 1.00 & 1.29 & 0.33 & 0.71 & 0.00 & 0.00\\
+Best of all (35 points) & 0.72 & -0.19 & 2.80 & 0.55 & 0.06 & -1.56 & 4.29 & -0.39 & 5.27 & 9.27\\
+\bottomrule\end{tabular}
+\end{adjustbox}\end{table}

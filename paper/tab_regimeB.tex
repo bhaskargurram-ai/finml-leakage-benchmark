@@ -1,0 +1,11 @@
+\begin{table}[t]\centering\small
+\caption{Regime signatures in Arena B. Annualised gross Sharpe ratios by NBER state, by VIX regime (high = days in the top tercile of the VIX close, 1991--2026) and by era. ``Full net is the full-sample Sharpe ratio net of 10\,bp one-way costs.}\label{tab:regimeB}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+Strategy & Full & Full net & Rec. & Exp. & High VIX & Low VIX & 1991--07 & 2008--26\\\midrule
+Clean (best) & 0.46 & -0.13 & 0.51 & 0.46 & 0.60 & 0.38 & 0.83 & 0.16\\
+ENTITY+TUNE (LightGBM) & 0.70 & 0.05 & 1.01 & 0.67 & 0.81 & 0.66 & 1.24 & 0.29\\
+ALIGN (best) & 8.87 & 7.84 & 8.05 & 9.42 & 8.84 & 10.11 & 9.64 & 8.35\\
+Momentum 12-1 & 0.42 & 0.29 & -0.16 & 0.55 & 0.25 & 0.64 & 0.68 & 0.22\\
+\bottomrule\end{tabular}
+\end{adjustbox}\end{table}

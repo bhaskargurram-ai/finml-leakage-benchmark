@@ -1,0 +1,24 @@
+\begin{table}[t]\centering\small
+\caption{Arena B: solo effects versus Shapley contributions. Panel A decomposes the change in net Sharpe ratio from clean to all five channels. Panel B repeats the decomposition over the four subtle channels with ALIGN off, for the gross Sharpe ratio and the rank IC (percentage points).}\label{tab:soloB}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+\multicolumn{11}{@{}l}{\emph{Panel A: net Sharpe ratio, five channels}}\\
+ & \multicolumn{2}{c}{ALIGN} & \multicolumn{2}{c}{ENTITY} & \multicolumn{2}{c}{FSEL} & \multicolumn{2}{c}{CVSHUF} & \multicolumn{2}{c}{TUNE}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Model & Solo & Shap. & Solo & Shap. & Solo & Shap. & Solo & Shap. & Solo & Shap.\\\midrule
+Ridge & 7.99 & 7.95 & 0.00 & 0.00 & 0.07 & 0.02 & 0.00 & 0.00 & 0.04 & 0.02\\
+LightGBM & 8.01 & 7.95 & 0.34 & 0.10 & -0.01 & -0.06 & -0.08 & -0.05 & 0.14 & 0.11\\
+Best of grid & 7.97 & 7.97 & -0.02 & 0.02 & -0.14 & -0.07 & -0.22 & -0.07 & 0.01 & 0.12\\
+\midrule
+\multicolumn{11}{@{}l}{\emph{Panel B: ALIGN off, four channels}}\\
+ & & & \multicolumn{2}{c}{ENTITY} & \multicolumn{2}{c}{FSEL} & \multicolumn{2}{c}{CVSHUF} & \multicolumn{2}{c}{TUNE}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Model & Metric & Clean & Solo & Shap. & Solo & Shap. & Solo & Shap. & Solo & Shap.\\\midrule
+Ridge & SR gross & 0.40 & -0.01 & 0.00 & 0.08 & 0.07 & 0.03 & 0.02 & 0.06 & 0.04\\
+ & IC & 2.70 & 0.01 & 0.04 & 0.13 & 0.15 & -0.04 & 0.00 & 0.05 & 0.03\\
+LightGBM & SR gross & 0.40 & 0.39 & 0.25 & 0.00 & -0.11 & 0.06 & 0.01 & 0.11 & 0.05\\
+ & IC & 2.15 & 0.85 & 0.68 & 0.25 & -0.15 & 0.07 & -0.02 & 0.54 & 0.30\\
+Best of grid & SR gross & 0.46 & 0.00 & 0.08 & -0.14 & -0.10 & 0.00 & 0.05 & 0.00 & 0.10\\
+ & IC & 2.51 & -0.13 & 0.10 & -0.31 & -0.13 & -0.29 & -0.01 & 0.23 & 0.49\\
+\bottomrule\end{tabular}
+\end{adjustbox}\end{table}

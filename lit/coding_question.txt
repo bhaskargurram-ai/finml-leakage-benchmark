@@ -1,0 +1,16 @@
+You are coding this paper for a methodological audit of evaluation practice in machine-learning return/price prediction. Read the full text (methods, data, experiments, appendix). Answer ONLY with a single line of JSON with these keys and allowed values, then one short sentence of evidence per key in a second JSON object 'evidence' quoting or paraphrasing the relevant passage with section/page:
+{"eligible": yes/no (yes only if the main empirical exercise is out-of-sample prediction of asset returns, prices or price direction, or a trading/portfolio backtest built on such predictions; volatility/VaR/option-pricing-only papers are no),
+ "split": one of chronological_single_split / walk_forward_or_rolling_refit / random_or_shuffled_split / kfold_cv_on_time_series / unclear,
+ "preproc_scope": one of fit_on_train_only / fit_on_full_sample / not_reported (scaling/normalisation/feature selection/decomposition such as EMD/VMD/wavelets),
+ "two_sided_transform": yes/no/unclear (any decomposition, filter, smoothing or denoising applied to the full series before splitting, e.g. EMD, CEEMDAN, VMD, wavelet, HP filter, moving averages centred),
+ "tuning_data": one of separate_validation_set_before_test / cross_validation_within_train / tuned_on_test_or_unclear / no_tuning_reported,
+ "purge_or_embargo": yes/no (for overlapping labels),
+ "execution_lag_or_release_lag_discussed": yes/no,
+ "n_models_or_configs_compared": integer or 'unclear',
+ "multiple_testing_or_snooping_adjustment": yes/no (e.g., deflated Sharpe, SPA/reality check, MCS, Bonferroni),
+ "forecast_comparison_test": yes/no (Diebold-Mariano, Clark-West, Giacomini-White, MCS),
+ "transaction_costs": yes/no/not_applicable,
+ "regime_or_subperiod_analysis": yes/no,
+ "benchmark": one of historical_average_or_random_walk / buy_and_hold / other_ml_only / none,
+ "test_period_years": number or 'unclear',
+ "code_or_data_available": yes/no}

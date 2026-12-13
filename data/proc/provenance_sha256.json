@@ -1,0 +1,58 @@
+{
+ "25_Portfolios_5x5_CSV.zip": {
+  "sha256": "2620276e6c6bc05e53ced0e329e4285ade808c5f27e195e4bf4615a87e1b1e81",
+  "bytes": 549792
+ },
+ "25_Portfolios_5x5_Daily_CSV.zip": {
+  "sha256": "996b27339a8b9285b69398e7651ecaf5b47fa2942c17a50d01ef6861ffe2105c",
+  "bytes": 4045334
+ },
+ "49_Industry_Portfolios_CSV.zip": {
+  "sha256": "13935b0f6e099f8c37561e111a9c4c4e8658b9be53e52db540f96ff3c8c1522e",
+  "bytes": 490180
+ },
+ "49_Industry_Portfolios_daily_CSV.zip": {
+  "sha256": "40f34cf571d1f6ae4aed9474ef4445adfdd06a34f6bd826b5830853d50d68353",
+  "bytes": 4180758
+ },
+ "F-F_Momentum_Factor_daily_CSV.zip": {
+  "sha256": "f85df2c620ed02244006c06f6f69d04f745265a2dcc6464ff840faf30e017b41",
+  "bytes": 85436
+ },
+ "F-F_Research_Data_Factors_CSV.zip": {
+  "sha256": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba",
+  "bytes": 13094
+ },
+ "F-F_Research_Data_Factors_daily_CSV.zip": {
+  "sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+  "bytes": 178487
+ },
+ "fred_AAA.csv": {
+  "sha256": "0496eb93dd282998a7cea7bc83f143f99e74397703b6f774f7c6294190ef1dd4",
+  "bytes": 20822
+ },
+ "fred_BAA.csv": {
+  "sha256": "fbc4eed17b66f32488122be12b3622a486f31300f9d55ea4a1269134a94fb5b6",
+  "bytes": 20901
+ },
+ "fred_DGS10.csv": {
+  "sha256": "0df617f5e294491e0570275225e84ae67447dae5661ea7b314b04875ba85b2b7",
+  "bytes": 269707
+ },
+ "fred_DTB3.csv": {
+  "sha256": "d0132be9768ad57c18a6c6a1f395ff6dfb524ab13cdbfd838992aeaff6d913e5",
+  "bytes": 301993
+ },
+ "fred_USREC.csv": {
+  "sha256": "30b9e2eab8edc85be57f44080107f65f21b48efc05cb74a81066f4efa8bf0b2c",
+  "bytes": 26855
+ },
+ "fred_VIXCLS.csv": {
+  "sha256": "5410fe41200f1e95dbdf871ac74ea311220a30fa78821837257399fca19aa55a",
+  "bytes": 162292
+ },
+ "gw2024.csv": {
+  "sha256": "fe50bcf8485c8261b1ed29001ebe1170287153c73eefca413126c8ab3c44e64a",
+  "bytes": 257939
+ }
+}

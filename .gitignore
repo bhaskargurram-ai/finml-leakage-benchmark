@@ -1,0 +1,14 @@
+data/raw/
+data/proc/*.pkl
+results/*.pkl
+__pycache__/
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.spl
+*.pdf
+!paper/figs/*.pdf

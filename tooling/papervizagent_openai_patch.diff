@@ -1,0 +1,38 @@
+diff --git a/utils/generation_utils.py b/utils/generation_utils.py
+index 8d67da4..d6b190d 100755
+--- a/utils/generation_utils.py
++++ b/utils/generation_utils.py
+@@ -52,7 +52,10 @@ def get_config_val(section, key, env_var, default=""):
+ # Initialize clients lazily or with robust defaults
+ try:
+     import google.auth
+-    creds, _ = google.auth.default()
++    try:
++        creds, _ = google.auth.default()
++    except Exception:  # project patch: no Google credentials; OpenAI-only setup
++        raise ValueError('no google credentials')
+     if not hasattr(creds, "service_account_email"):
+         print(f"DEBUG: Running with credentials: {type(creds)}")
+     project_id = get_config_val("google_cloud", "project_id", "GOOGLE_CLOUD_PROJECT", "")
+@@ -71,7 +74,7 @@ except ValueError:
+         print("Warning: Could not initialize Gemini Client. Missing credentials.")
+         gemini_client = None
+ 
+-anthropic_project_id = get_config_val("anthropic", "project_id", "ANTHROPIC_PROJECT_ID", project_id)
++anthropic_project_id = get_config_val("anthropic", "project_id", "ANTHROPIC_PROJECT_ID", globals().get('project_id', ''))
+ anthropic_region = get_config_val("anthropic", "region", "ANTHROPIC_REGION", "us-central1")
+ try:
+     anthropic_client = AsyncAnthropicVertex(region=anthropic_region, project_id=anthropic_project_id)
+@@ -117,6 +120,12 @@ async def call_gemini_with_retry_async(
+     """
+     ASYNC: Call Gemini API with asynchronous retry logic.
+     """
++    if model_name.lower().startswith(("gpt", "o3", "o4")):  # project patch: route text/vision calls to OpenAI
++        si = getattr(config, "system_instruction", None)
++        return await call_openai_with_retry_async(model_name, contents, {
++            "system_prompt": si if isinstance(si, str) else (str(si) if si else ""),
++            "temperature": 1, "candidate_num": getattr(config, "candidate_count", 1) or 1,
++            "max_completion_tokens": 32000}, max_attempts=max_attempts, retry_delay=retry_delay, error_context=error_context)
+     result_list = []
+     target_candidate_count = config.candidate_count
+     # Gemini API max candidate count is 8. We will call multiple times if needed.
