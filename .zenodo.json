@@ -1,0 +1,8 @@
+{
+  "title": "finml-leakage-benchmark: code, results and literature audit for 'How much of financial machine learning is leakage?'",
+  "description": "Code, result files and coded literature audit for the paper 'How much of financial machine learning is leakage? A critical survey, factorial benchmark and point-in-time walk-forward protocol'. CPU-only pipeline on public data (Kenneth R. French Data Library, Goyal-Welch-Zafirov predictors, FRED).",
+  "upload_type": "software",
+  "creators": [{"name": "Gurram, Bhaskar", "affiliation": "Independent Researcher"}],
+  "license": "MIT",
+  "keywords": ["look-ahead bias", "data leakage", "machine learning", "return predictability", "backtest overfitting", "walk-forward"]
+}
