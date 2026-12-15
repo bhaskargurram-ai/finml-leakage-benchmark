@@ -1,0 +1,20 @@
+\begin{table}[htbp]\centering\small
+\caption{Arena A: inflation with and without two-sided detrending. $R^2_{OS}$ (\%) and its change $\Delta$ from the clean configuration (percentage points) when all five channels are on and when the four other channels (SCALE, PUB, FSEL and TUNE) are on with HP off, with 95\% moving-block bootstrap intervals (12-month blocks, 2{,}000 draws; the test-set winner is re-selected inside each draw). $P(\Delta\le0)$ is the share of draws in which the four-channel configuration does not beat the clean one.}\label{tab:nohpA}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrlrrlr@{}}\toprule
+ & & \multicolumn{3}{c}{All five channels on} & \multicolumn{4}{c}{HP off, four other channels on}\\\cmidrule(lr){3-5}\cmidrule(l){6-9}
+Model & Clean & $R^2_{OS}$ & $\Delta$ & 95\% CI & $R^2_{OS}$ & $\Delta$ & 95\% CI & $P(\Delta\le0)$\\\midrule
+OLS (6 screened) & -3.49 & 1.94 & 5.43 & [-0.26, 11.51] & -3.14 & 0.35 & [-1.78, 2.52] & 0.435\\
+Ridge & 0.28 & 4.13 & 3.85 & [1.77, 6.45] & 0.45 & 0.17 & [-1.10, 2.24] & 0.285\\
+Lasso & 0.57 & 3.98 & 3.41 & [1.21, 5.88] & 0.66 & 0.08 & [-1.25, 2.02] & 0.386\\
+Elastic net & 0.63 & 4.08 & 3.45 & [1.24, 6.03] & 0.23 & -0.40 & [-1.75, 1.93] & 0.524\\
+PCR & 0.09 & 3.48 & 3.39 & [1.45, 6.84] & 0.70 & 0.61 & [-0.45, 2.44] & 0.102\\
+Random forest & -1.92 & 3.68 & 5.60 & [1.65, 9.95] & -0.47 & 1.45 & [-0.17, 3.13] & 0.041\\
+LightGBM & -4.38 & 1.62 & 6.01 & [0.28, 12.02] & -3.96 & 0.42 & [-1.93, 2.75] & 0.365\\
+MLP & -17.21 & -1.93 & 15.28 & [4.01, 28.79] & -13.93 & 3.27 & [-5.00, 13.46] & 0.245\\
+Combination & 1.00 & 3.50 & 2.50 & [1.52, 3.49] & 1.41 & 0.40 & [0.07, 0.73] & 0.007\\\midrule
+Best of grid (35) & -4.53 & 4.13 & 8.66 & [4.33, 14.95] & 1.41 & 5.94 & [1.87, 11.88] & 0.000\\
+Best of grid (28) & -0.24 & 4.13 & 4.37 & [1.90, 8.44] & 1.41 & 1.65 & [-0.47, 4.52] & 0.060\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,19 +1,20 @@
-\begin{table}[t]\centering\small
-\caption{Arena A: equity premium prediction, 1957--2024. $R^2_{OS}$ (\%) relative to the recursive historical average with \citet{clark2007} significance ($^{*}$, $^{**}$, $^{***}$: 10\%, 5\%, 1\%, one-sided); CER is the annualised certainty-equivalent gain (\%) for $\gamma=3$. Shapley columns attribute the change from the clean to the all-channels configuration to each channel (percentage points of $R^2_{OS}$); they sum to $\Delta$.}\label{tab:arenaA}
+\begin{table}[htbp]\centering\small
+\caption{Arena A: equity premium prediction, 1957--2024. $R^2_{OS}$ (\%) relative to the recursive historical average with \citet{clark2007} significance ($^{*}$, $^{**}$, $^{***}$: 10\%, 5\%, 1\%, one-sided; indicative only for the non-linear models, see Section~\ref{sec:resA}); CER is the annualised certainty-equivalent gain (\%) over the historical-average strategy for $\gamma=3$ (\ref{app:metrics}). Shapley columns attribute the change from the clean to the all-channels configuration to each channel (percentage points of $R^2_{OS}$); they sum to $\Delta$. ``Best of grid'' selects among all 35 grid points, or among the 28 points that exclude the random forest and the MLP (the grid used in the placebo runs). Entries are rounded independently, so differences and sums of rounded entries can deviate from the reported $\Delta$ by up to 0.02; the unrounded Shapley values sum to $\Delta$ exactly.}\label{tab:arenaA}
 \begin{adjustbox}{max width=\textwidth}
 \begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
  & \multicolumn{2}{c}{Clean} & \multicolumn{2}{c}{All channels on} & & \multicolumn{5}{c}{Shapley decomposition of $\Delta R^2_{OS}$}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){7-11}
 Model & $R^2_{OS}$ & CER & $R^2_{OS}$ & CER & $\Delta$ & SCALE & PUB & HP & FSEL & TUNE\\\midrule
-OLS (kitchen sink) & $-3.49^{**}$ & 2.93 & $-5.65^{**}$ & 4.61 & -2.16 & 0.00 & -0.24 & -4.21 & 2.29 & 0.00\\
-Ridge & $0.28^{***}$ & 2.73 & $3.03^{***}$ & 4.15 & 2.75 & -0.11 & 0.04 & -0.53 & 1.16 & 2.19\\
-Lasso & $0.57^{***}$ & 2.37 & $2.65^{***}$ & 3.64 & 2.08 & 0.01 & 0.00 & 0.97 & 0.38 & 0.71\\
-Elastic net & $0.63^{***}$ & 2.47 & $2.44^{***}$ & 3.81 & 1.81 & -0.20 & 0.00 & -0.70 & 0.59 & 2.12\\
-PCR & $0.09^{***}$ & 3.25 & $3.62^{***}$ & 4.65 & 3.53 & -0.28 & -0.22 & 2.34 & -0.30 & 1.99\\
-Random forest & $-1.92$ & 2.54 & $3.03^{***}$ & 4.35 & 4.95 & 0.00 & -0.03 & 2.85 & 1.91 & 0.22\\
-LightGBM & $-3.70$ & 2.32 & $1.40^{***}$ & 3.62 & 5.10 & 0.00 & -0.37 & 3.37 & 1.67 & 0.43\\
-MLP & $-17.21$ & 2.25 & $-15.13$ & 2.79 & 2.08 & 1.94 & -0.27 & 2.31 & -5.05 & 3.15\\
-Combination & $1.00^{***}$ & 2.30 & $2.96^{***}$ & 3.60 & 1.96 & 0.00 & -0.04 & 1.29 & 0.71 & 0.00\\
+OLS (6 screened) & $-3.49^{**}$ & 2.92 & $1.94^{***}$ & 4.73 & 5.43 & 0.00 & -0.14 & 2.78 & 2.78 & 0.00\\
+Ridge & $0.28^{***}$ & 2.73 & $4.13^{***}$ & 4.47 & 3.85 & -0.19 & 0.06 & 1.72 & 1.11 & 1.14\\
+Lasso & $0.57^{***}$ & 2.37 & $3.98^{***}$ & 4.66 & 3.41 & -0.09 & 0.02 & 1.20 & 1.14 & 1.13\\
+Elastic net & $0.63^{***}$ & 2.47 & $4.08^{***}$ & 4.76 & 3.45 & -0.03 & 0.02 & 1.08 & 1.00 & 1.37\\
+PCR & $0.09^{***}$ & 3.24 & $3.48^{***}$ & 3.89 & 3.39 & 0.36 & -0.22 & 3.37 & -0.53 & 0.41\\
+Random forest & $-1.92$ & 2.56 & $3.68^{***}$ & 4.79 & 5.60 & 0.00 & 0.05 & 4.97 & 0.48 & 0.11\\
+LightGBM & $-4.38$ & 2.12 & $1.62^{***}$ & 3.51 & 6.01 & 0.00 & -0.16 & 5.43 & -0.09 & 0.82\\
+MLP & $-17.21$ & 2.23 & $-1.93^{***}$ & 2.03 & 15.28 & 1.48 & -0.34 & 15.00 & -3.39 & 2.51\\
+Combination & $1.00^{***}$ & 2.37 & $3.50^{***}$ & 4.82 & 2.50 & 0.00 & -0.02 & 2.25 & 0.26 & 0.00\\
 \midrule
-Best of all (35 points) & $-4.07$ & 2.25 & $3.62^{***}$ & 4.65 & 7.68 & -0.19 & 0.55 & -1.56 & -0.39 & 9.27\\
+Best of grid (35 points) & $-4.53$ & 2.00 & $4.13^{***}$ & 4.47 & 8.66 & 0.04 & 0.74 & 2.49 & 2.30 & 3.08\\
+Best of grid (28 points) & $-0.24^{**}$ & 2.38 & $4.13^{***}$ & 4.47 & 4.37 & 0.13 & 0.00 & 1.62 & 1.11 & 1.51\\
 \bottomrule\end{tabular}
 \end{adjustbox}\end{table}

@@ -1,0 +1,25 @@
+{
+ "A_clean_median_range": 4.69594687830236,
+ "A_allon_median_range": 5.350658485901519,
+ "A_clean_allpos_fams": 0,
+ "A_allon_allpos_fams": 5,
+ "A_share_leaky_allpos": 0.2007168458781362,
+ "A_spearman_n_on": {
+  "range": 0.0012001556550964596,
+  "minsub": 0.2903249754116281,
+  "allpos": 0.396705249218802
+ },
+ "B_clean_range": {
+  "ridge": 0.384,
+  "lgbm": 0.581,
+  "best": 0.322
+ },
+ "B_align_median_range": 1.503659325007503,
+ "B_align_median_relrange": 0.169494783909735,
+ "B_clean_relrange": {
+  "ridge": 0.952,
+  "lgbm": 1.442,
+  "best": 0.701
+ },
+ "B_noalign_leaky_median_relrange": 0.9585804009055169
+}

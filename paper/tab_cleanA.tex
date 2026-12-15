@@ -1,0 +1,20 @@
+\begin{sidewaystable}\centering\small
+\caption{Arena A, clean configuration: inference and detrending arms. $R^2_{OS}$ (\%) with its 95\% moving-block bootstrap interval, one-sided $p$-values of the \citet{clark2007} (CW) and \citet{diebold1995} (DM, Newey--West variance) tests against the historical average, and the CER gain (\%). The last four columns repeat the clean pipeline with no detrending of the persistent predictors and with the real-time regression filter of \citet{hamilton2018} ($h=24$, $p=12$) in place of the one-sided HP filter. The \citet{hansen2005} SPA test of the null that no forecast beats the historical average has consistent $p$-values of 0.06 over the 32 distinct fixed grid points and 0.28 over the nine validation-tuned family forecasts (stationary bootstrap, mean block 12 months, 5{,}000 draws).}\label{tab:cleanA}
+\begin{adjustbox}{max width=\textheight}
+\begin{tabular}{@{}lrlrrrrrrr@{}}\toprule
+ & \multicolumn{5}{c}{One-sided HP (baseline)} & \multicolumn{2}{c}{No detrending} & \multicolumn{2}{c}{Hamilton filter}\\\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(l){9-10}
+Model & $R^2_{OS}$ & 95\% CI & CW $p$ & DM $p$ & CER & $R^2_{OS}$ & CW $p$ & $R^2_{OS}$ & CW $p$\\\midrule
+OLS (6 screened) & -3.49 & [-9.10, 1.07] & 0.022 & 0.897 & 2.92 & -10.77 & 0.985 & -4.34 & 0.680\\
+Ridge & 0.28 & [-2.19, 2.83] & 0.004 & 0.414 & 2.73 & -0.91 & 0.663 & -0.58 & 0.296\\
+Lasso & 0.57 & [-1.52, 2.55] & 0.004 & 0.288 & 2.37 & -1.01 & 0.717 & -0.01 & 0.070\\
+Elastic net & 0.63 & [-1.69, 2.81] & 0.002 & 0.288 & 2.47 & -0.55 & 0.579 & 0.01 & 0.076\\
+PCR & 0.09 & [-3.23, 3.16] & 0.001 & 0.478 & 3.24 & -3.75 & 0.665 & -0.46 & 0.055\\
+Random forest & -1.92 & [-7.15, 2.16] & 0.122 & 0.789 & 2.56 & -2.41 & 0.645 & -2.72 & 0.608\\
+LightGBM & -4.38 & [-10.47, 0.36] & 0.331 & 0.935 & 2.12 & -5.43 & 0.611 & -4.23 & 0.506\\
+MLP & -17.21 & [-30.19, -6.91] & 0.125 & 0.997 & 2.23 & -18.47 & 0.952 & -21.63 & 0.530\\
+Combination & 1.00 & [-0.61, 2.57] & 0.005 & 0.100 & 2.37 & -0.16 & 0.190 & 0.03 & 0.195\\\midrule
+Best of grid (35) & -4.53 & [-11.41, 0.85] & 0.471 & 0.914 & 2.00 & -1.33 & 0.224 & -0.37 & 0.045\\
+Best of grid (28) & -0.24 & [-3.03, 2.42] & 0.011 & 0.575 & 2.38 & -1.18 & 0.195 & -0.51 & 0.070\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{sidewaystable}

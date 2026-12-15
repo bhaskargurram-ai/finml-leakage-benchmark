@@ -1,24 +1,13 @@
-\ifdefined\AnonVersion
 \section*{Data availability}
-All data are public: the Kenneth R.\ French Data Library, the Goyal--Welch--Zafirov predictor data and FRED (USREC, VIXCLS). Code that reproduces every table and figure, the result files and the coded literature audit are publicly archived; the link is withheld for anonymous review and given on the title page.
+All data are public: the Kenneth R.\ French Data Library, the Goyal--Welch--Zafirov predictor data and FRED (USREC, VIXCLS). An anonymized replication package (code, checksums, result files, and the coded 26-paper audit) is uploaded as an Online Supplement for peer review; the public archival repository and DOI are withheld for anonymous review and provided on the title page.
 
-\else
-\section*{Data availability}
-All data are public: the Kenneth R.\ French Data Library, the Goyal--Welch--Zafirov predictor data and FRED (USREC, VIXCLS). Code that downloads the data, verifies checksums and reproduces every table and figure, together with the result files behind every reported number and the coded literature audit, is publicly available at \url{https://github.com/bhaskargurram-ai/finml-leakage-benchmark} and archived on Zenodo (release v1.1.0, doi:~\href{https://doi.org/10.5281/zenodo.25221422}{10.5281/zenodo.25221422}).
-\fi
+
 
 \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
-Generative AI tools were used to assist with writing and running the analysis code, screening the full texts in the audit of Section~\ref{sec:audit}, manuscript drafting, language refinement and editorial improvements. No AI tool generated data, and every figure is drawn programmatically from the result files. All content was reviewed and validated by the author, who takes full responsibility for the final manuscript.
+During the preparation of this work the author(s) used Claude (Anthropic) and GPT-5.4-mini (OpenAI) in order to assist with developing the analysis code, drafting the manuscript, and improving its language and readability, and used Undermind (Undermind, Inc.) in order to search the literature and to code the full texts of the 26 articles in the audit of Section~\ref{sec:audit}, as described in that section and in Section~S1 of the Online Supplement. No AI tool generated data, and every table and figure is produced by the replication code from the stored result files. After using these tools, the author(s) reviewed and edited the content as needed and take(s) full responsibility for the content of the published article.
 
-\ifdefined\DeclOnTitlePage\else
 \section*{Funding}
 This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
 \section*{Declaration of competing interest}
-The author declares no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
-\fi
-
-\ifdefined\AnonVersion\else
-\section*{CRediT authorship contribution statement}
-Bhaskar Gurram: Conceptualization, Methodology, Software, Formal analysis, Data curation, Writing -- original draft, Writing -- review \& editing, Visualization.
-\fi
+The author(s) declare(s) no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.

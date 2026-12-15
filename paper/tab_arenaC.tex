@@ -1,0 +1,21 @@
+\begin{table}[htbp]\centering\small
+\caption{Arena C: next-day return forecasts from a VMD decomposition of the log price index, 2000--2026 (6{,}746 trading days). $R^2_{OS}$ (\%) relative to the training-window mean return, with 95\% moving-block bootstrap intervals (21-day blocks, 2{,}000 draws), and the share of days on which the sign of the forecast is correct (hit rate, \%). ``DECOMP alone'' runs the decomposition once on the full series and leaves the other three channels off; ``All four on'' switches on DECOMP, SCALE, SHUF and TUNE; ``DECOMP off'' keeps the causal trailing-window decomposition and switches on the other three; $\Delta$ is the change from the clean configuration.}\label{tab:arenaC}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}llrlrrlrlrr@{}}\toprule
+ & & \multicolumn{2}{c}{Clean} & DECOMP alone & \multicolumn{2}{c}{All four on} & \multicolumn{2}{c}{DECOMP off, three on} & \multicolumn{2}{c}{Hit rate}\\\cmidrule(lr){3-4}\cmidrule(lr){5-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+Series & Model & $R^2_{OS}$ & 95\% CI & $R^2_{OS}$ & $R^2_{OS}$ & 95\% CI & $\Delta$ & 95\% CI & Clean & All on\\\midrule
+Market index & LSTM & -0.21 & [-0.68, 0.17] & 58.4 & 57.7 & [54.0, 61.2] & 0.25 & [-0.08, 0.72] & 51.6 & 78.4\\
+ & Ridge & -2.25 & [-4.54, -0.66] & 76.0 & 75.7 & [72.6, 78.1] & 1.90 & [0.40, 4.14] & 51.3 & 82.9\\
+Agriculture & LSTM & 0.05 & [-0.59, 0.75] & 32.3 & 28.9 & [25.9, 32.1] & -0.32 & [-0.98, 0.38] & 51.4 & 68.4\\
+ & Ridge & -4.72 & [-7.44, -2.62] & 36.3 & 36.6 & [31.4, 40.6] & 4.33 & [2.38, 6.88] & 50.3 & 70.0\\
+Healthcare & LSTM & -0.34 & [-1.08, 0.36] & 36.0 & 32.7 & [30.3, 35.4] & 0.46 & [-0.03, 1.07] & 52.0 & 69.1\\
+ & Ridge & -0.18 & [-0.75, 0.39] & 37.9 & 38.4 & [33.2, 42.5] & -0.06 & [-0.13, 0.03] & 52.0 & 71.4\\
+Machinery & LSTM & -0.69 & [-1.56, 0.00] & 51.8 & 49.7 & [46.9, 52.8] & 0.45 & [-0.15, 1.37] & 50.8 & 75.1\\
+ & Ridge & -0.28 & [-0.85, 0.27] & 63.3 & 63.3 & [60.5, 65.8] & 0.01 & [-0.15, 0.19] & 50.7 & 78.9\\
+Utilities & LSTM & 0.01 & [-0.69, 0.68] & 55.9 & 54.9 & [51.1, 59.6] & -0.06 & [-0.48, 0.56] & 53.2 & 78.8\\
+ & Ridge & -0.80 & [-2.15, 0.53] & 75.0 & 74.9 & [71.3, 77.5] & 0.17 & [-0.11, 0.54] & 51.6 & 83.4\\
+Transportation & LSTM & -0.66 & [-1.39, -0.01] & 33.9 & 32.5 & [29.8, 35.1] & 0.65 & [0.05, 1.31] & 51.3 & 69.7\\
+ & Ridge & -0.62 & [-1.21, -0.03] & 36.3 & 36.9 & [32.8, 40.5] & 0.35 & [0.01, 0.72] & 52.0 & 71.4\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{table}

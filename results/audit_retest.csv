@@ -1,0 +1,15 @@
+item,agree_pct,kappa_retest
+eligible,92.3,0.0
+split,96.2,0.93
+preproc_scope,88.5,0.78
+two_sided_transform,80.8,0.47
+tuning_data,88.5,0.82
+purge_or_embargo,100.0,1.0
+execution_lag_or_release_lag_discussed,96.2,0.91
+multiple_testing_or_snooping_adjustment,100.0,1.0
+forecast_comparison_test,100.0,1.0
+transaction_costs,92.3,0.88
+regime_or_subperiod_analysis,88.5,0.76
+benchmark,80.8,0.74
+code_or_data_available,100.0,1.0
+overall,92.6,

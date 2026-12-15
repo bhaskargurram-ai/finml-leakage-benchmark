@@ -1,0 +1,48 @@
+{
+ "grid35": {
+  "spa_p_consistent": 0.0598,
+  "spa_p_lower": 0.0546,
+  "spa_p_upper": 0.0676,
+  "rc_p": 0.7232,
+  "t_spa": 2.0068759216021506,
+  "best_k": 17,
+  "n_models": 32,
+  "dropped": [
+   11,
+   12,
+   18
+  ],
+  "dropped_labels": [
+   "('lasso', {'alpha': np.float64(0.01)})",
+   "('lasso', {'alpha': np.float64(0.03162277660168379)})",
+   "('enet', {'alpha': np.float64(0.03162277660168379)})"
+  ],
+  "best_label": "('enet', {'alpha': np.float64(0.01)})"
+ },
+ "grid28": {
+  "spa_p_consistent": 0.0592,
+  "spa_p_lower": 0.0546,
+  "spa_p_upper": 0.0626,
+  "rc_p": 0.5938,
+  "t_spa": 2.0068759216021506,
+  "best_k": 17,
+  "n_models": 25,
+  "dropped": [
+   11,
+   12,
+   18
+  ],
+  "best_label": "('enet', {'alpha': np.float64(0.01)})"
+ },
+ "families9": {
+  "spa_p_consistent": 0.2814,
+  "spa_p_lower": 0.2204,
+  "spa_p_upper": 0.333,
+  "rc_p": 0.6894,
+  "t_spa": 1.2013823886828383,
+  "best_k": 8,
+  "n_models": 9,
+  "dropped": [],
+  "best_label": "comb"
+ }
+}

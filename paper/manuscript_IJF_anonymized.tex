@@ -1,0 +1,45 @@
+\documentclass[preprint,authoryear,11pt]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,graphicx,enumitem,multirow,xcolor}
+\usepackage[hidelinks,pdfauthor={},pdftitle={},pdfcreator={},pdfproducer={}]{hyperref}
+\usepackage{adjustbox,microtype,rotating}
+\usepackage[section]{placeins}
+\setlength{\emergencystretch}{3em}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}\setstretch{1.0}
+\hyphenation{ALIGN ENTITY CVSHUF SCALE FSEL TUNE START LightGBM}
+\journal{International Journal of Forecasting}
+\def\AnonVersion{}
+% APA: "and" in narrative citations, "&" in parenthetical ones
+\makeatletter
+\newcommand{\ijf@and}{\&}\DeclareRobustCommand{\citeand}{\ijf@and}
+\NewCommandCopy{\ijf@citet}{\citet}\NewCommandCopy{\ijf@citep}{\citep}\NewCommandCopy{\ijf@citealp}{\citealp}\NewCommandCopy{\ijf@citeauthor}{\citeauthor}
+\DeclareRobustCommand{\citet}{\gdef\ijf@and{and}\ijf@citet}
+\DeclareRobustCommand{\citeauthor}{\gdef\ijf@and{and}\ijf@citeauthor}
+\DeclareRobustCommand{\citep}{\gdef\ijf@and{\&}\ijf@citep}
+\DeclareRobustCommand{\citealp}{\gdef\ijf@and{\&}\ijf@citealp}
+\makeatother
+\begin{document}
+\begin{frontmatter}
+\title{Evaluation leakage in financial machine learning: A factorial benchmark, literature audit, and walk-forward protocol}
+\input{abstract}
+\end{frontmatter}
+\input{sec_intro}
+\input{sec_survey}
+\input{sec_audit}
+\input{sec_design}
+\input{sec_resA}
+\input{sec_resB}
+\input{sec_resC}
+\input{sec_placebo}
+\input{sec_regime}
+\input{sec_protocol}
+\input{sec_conclusion}
+\input{sec_declarations}
+\bibliographystyle{ijf-apa}
+\bibliography{refs}
+\appendix
+\input{sec_appendix}
+\end{document}

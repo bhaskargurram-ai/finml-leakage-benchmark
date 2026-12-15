@@ -1,5 +1,5 @@
-\begin{table}[t]\centering\small
-\caption{Arena B: weekly long--short industry rotation, 49 Fama--French industries, 1991--2026. Annualised Sharpe ratios gross and net of 10\,bp one-way costs, mean daily cross-sectional rank IC (\%), and turnover, the mean weekly sum of absolute weight changes (gross exposure is two). ``Four subtle channels switches on ENTITY, FSEL, CVSHUF and TUNE with ALIGN off.}\label{tab:arenaB}
+\begin{table}[htbp]\centering\small
+\caption{Arena B: weekly long--short industry rotation, 49 Fama--French industries, 1991--2026. Annualised Sharpe ratios gross and net of 10\,bp one-way costs, mean daily cross-sectional rank IC (\%), and turnover, the mean weekly sum of absolute weight changes (gross exposure is two). ``Four subtle channels'' switches on ENTITY, FSEL, CVSHUF and TUNE with ALIGN off.}\label{tab:arenaB}
 \begin{adjustbox}{max width=\textwidth}
 \begin{tabular}{@{}llrrrr@{}}\toprule
 Model & Configuration & SR gross & SR net & IC & Turnover\\\midrule
@@ -19,7 +19,7 @@ Best of grid & Clean & 0.46 & -0.13 & 2.51 & 1.74\\
  & All five channels & 8.88 & 7.84 & 40.50 & 3.06\\
 \midrule
 \multicolumn{6}{@{}l}{\emph{Non-ML baselines (no tuning)}}\\
-Industry momentum 12-1 & & 0.42 & 0.29 & 3.61 & --\\
-Short-term reversal (5 days) & & 0.48 & -0.60 & 1.52 & --\\
+Industry momentum 12-1 & & 0.42 & 0.29 & 3.61 & 0.46\\
+Short-term reversal (5 days) & & 0.48 & -0.60 & 1.52 & 3.10\\
 \bottomrule\end{tabular}
 \end{adjustbox}\end{table}

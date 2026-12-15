@@ -1,0 +1,33 @@
+\begin{table}[htbp]\centering\small
+\caption{Full-text audit of 26 ML return-prediction articles (open-access subsample of a random draw from nine journals, 2019--2026). Counts and shares of the 26 papers under the first automated coding pass, with Wilson 95\% intervals, and counts under an independent second pass with the same tool. ``Described'' means that the paper states the practice; ``not reported'' and ``not described'' mean that the paper is silent.}\label{tab:audit}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}llrrlr@{}}\toprule
+Item & Coding & $n$ & Share (\%) & 95\% CI & $n$, second pass\\\midrule
+Data split & Walk-forward or rolling refits & 16 & 62 & [43, 78] & 16\\
+ & Single chronological split & 4 & 15 & [6, 34] & 4\\
+ & Random, shuffled or $K$-fold on time series & 4 & 15 & [6, 34] & 3\\
+ & Not described & 2 & 8 & [2, 24] & 3\\
+Preprocessing scope & Training window only & 4 & 15 & [6, 34] & 3\\
+ & Full sample (described) & 6 & 23 & [11, 42] & 6\\
+ & Not reported & 16 & 62 & [43, 78] & 17\\
+Two-sided decomposition or smoother before split & Yes (described) & 4 & 15 & [6, 34] & 3\\
+ & Unclear & 0 & 0 & [0, 13] & 4\\
+Hyperparameter tuning & Validation block or CV within training & 16 & 62 & [43, 78] & 15\\
+ & On test data, or data not described & 8 & 31 & [17, 50] & 9\\
+ & No tuning reported & 2 & 8 & [2, 24] & 2\\
+Purge or embargo for overlapping labels & Yes & 1 & 4 & [1, 19] & 1\\
+Multiple-testing or data-snooping adjustment & Yes & 1 & 4 & [1, 19] & 1\\
+Formal forecast-comparison test (DM, CW, MCS) & Yes & 5 & 19 & [9, 38] & 5\\
+Benchmark & Historical average or random walk & 4 & 15 & [6, 34] & 5\\
+ & Buy-and-hold & 7 & 27 & [14, 46] & 7\\
+ & Other ML models only & 10 & 38 & [22, 57] & 9\\
+ & None & 5 & 19 & [9, 38] & 5\\
+Regime or subperiod analysis & Yes & 11 & 42 & [26, 61] & 10\\
+Transaction costs (trading papers, $n=17$) & Yes & 5 & 29 & [13, 53] & 5 of 15\\\midrule
+At least one high-risk code & Including undisclosed tuning data & 13 & 50 & [32, 68] & 15\\
+Leaky practice described & Shuffled split, full-sample or two-sided step (both passes) & 8 & 31 & [17, 50] & --\\
+ & Same, or test-set selection found in second pass & 12 & 46 & [29, 65] & --\\
+Fully documented clean pipeline & Yes & 3 & 12 & [4, 29] & 3\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{table}

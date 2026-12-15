@@ -1,0 +1,31 @@
+group,score,auc,n_leaky,arena
+any channel on,range,0.5306451612903226,310,A
+any channel on,minsub,0.7983870967741935,310,A
+any channel on,allpos,0.7596774193548387,310,A
+"only timing/smoothing on (PUB, HP)",range,0.43333333333333335,30,A
+"only timing/smoothing on (PUB, HP)",minsub,0.6,30,A
+"only timing/smoothing on (PUB, HP)",allpos,0.75,30,A
+"only selection on (FSEL, TUNE)",range,0.7666666666666667,30,A
+"only selection on (FSEL, TUNE)",minsub,0.8666666666666667,30,A
+"only selection on (FSEL, TUNE)",allpos,0.5666666666666667,30,A
+HP on,range,0.3375,160,A
+HP on,minsub,0.7625,160,A
+HP on,allpos,0.975,160,A
+"HP off, other on",range,0.7366666666666667,150,A
+"HP off, other on",minsub,0.8366666666666667,150,A
+"HP off, other on",allpos,0.53,150,A
+all five on,range,0.3,10,A
+all five on,minsub,1.0,10,A
+all five on,allpos,1.0,10,A
+any channel on,range,0.0967741935483871,93,B
+any channel on,minsub,0.8172043010752689,93,B
+any channel on,allpos,0.6612903225806451,93,B
+ALIGN on (timing),range,0.0,48,B
+ALIGN on (timing),minsub,1.0,48,B
+ALIGN on (timing),allpos,0.6666666666666666,48,B
+"ALIGN off, selection/entity on",range,0.2,45,B
+"ALIGN off, selection/entity on",minsub,0.6222222222222222,45,B
+"ALIGN off, selection/entity on",allpos,0.6555555555555556,45,B
+any channel on,relrange,0.7526881720430108,93,B
+ALIGN on (timing),relrange,1.0,48,B
+"ALIGN off, selection/entity on",relrange,0.4888888888888889,45,B

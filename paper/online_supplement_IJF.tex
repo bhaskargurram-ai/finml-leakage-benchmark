@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,multirow,xcolor,natbib}
+\usepackage[hidelinks,pdfauthor={},pdfcreator={},pdfproducer={}]{hyperref}
+\usepackage{adjustbox,microtype,rotating}
+\renewcommand{\thetable}{S.\arabic{table}}
+\renewcommand{\thesection}{S\arabic{section}}
+\hyphenation{ALIGN ENTITY CVSHUF SCALE FSEL TUNE START LightGBM}
+% APA: "and" in narrative citations, "&" in parenthetical ones
+\makeatletter
+\newcommand{\ijf@and}{\&}\DeclareRobustCommand{\citeand}{\ijf@and}
+\NewCommandCopy{\ijf@citet}{\citet}\NewCommandCopy{\ijf@citep}{\citep}\NewCommandCopy{\ijf@citealp}{\citealp}\NewCommandCopy{\ijf@citeauthor}{\citeauthor}
+\DeclareRobustCommand{\citet}{\gdef\ijf@and{and}\ijf@citet}
+\DeclareRobustCommand{\citeauthor}{\gdef\ijf@and{and}\ijf@citeauthor}
+\DeclareRobustCommand{\citep}{\gdef\ijf@and{\&}\ijf@citep}
+\DeclareRobustCommand{\citealp}{\gdef\ijf@and{\&}\ijf@citealp}
+\makeatother
+\begin{document}
+\begin{center}{\Large\bfseries Online Supplement\par}\vspace{0.6em}{\large ``Evaluation leakage in financial machine learning: A factorial benchmark, literature audit, and walk-forward protocol''\par}\end{center}
+\vspace{1em}
+\noindent This supplement contains the audit protocol (Section~S1), the anatomy of the certainty-equivalent return gain (Section~S2) and additional tables for both arenas (Section~S3). Section, table and requirement numbers without the prefix S refer to the paper. The replication package (code, result files and the coded audit) is a separate archive.
+
+\section{Audit protocol}
+The corpus was assembled from the OpenAlex and Semantic Scholar application programming interfaces with the query and journal list of Section~3 of the paper; the abstract screen is a set of regular expressions in the replication code. For the full-text audit, each article was read by Undermind, a literature tool built on large language models that retrieves the open-access full text of a paper and answers a question about it. The question was the coding schema: a fixed list of items, each with a closed set of admissible codes (eligibility; type of split; scope of preprocessing; two-sided transformation; data used for tuning; purging; execution or release lag; number of configurations; multiple-testing adjustment; forecast-comparison test; transaction costs; benchmark; trading exercise; length of the test period; regime analysis). The first pass returned one code per item. The second pass, run independently in December 2026, repeated the question in a new session and asked in addition for a justification of each code with section and page, and for a finer tuning code that separates ``tuned on the test set, confirmed by the text or tables'' from ``data used for tuning not described''. No human coded the papers independently, so the agreement rate in Section~3 of the paper is a test--retest statistic of one tool and not an inter-rater reliability. The replication package contains the instructions of both passes, the codes of both passes, the page-referenced evidence for all 26 papers and the script that computes every count, share and interval in Section~3 of the paper.
+
+\section{Anatomy of the CER gain}
+Table~\ref{tab:cerdiag} decomposes the clean CER gains of Arena A, as discussed in Appendix~B of the paper.
+
+\input{tab_cerdiag}
+
+\section{Additional tables}
+Table~\ref{tab:solo} compares solo and Shapley effects in Arena A and Table~\ref{tab:soloB} in Arena B. Table~\ref{tab:placeboA} summarises the 100 placebo permutations of Arena A. Table~\ref{tab:costB} varies the trading cost in Arena B, and Table~\ref{tab:regimeB} gives the regime profile of the Arena B strategies. Table~\ref{tab:bootA} gives the bootstrap intervals of the levels, of the inflation and of the Shapley contributions in Arena A.
+
+\input{tab_soloA}
+\input{tab_soloB}
+\input{tab_placeboA}
+\input{tab_costB}
+\input{tab_regimeB}
+\input{tab_bootA}
+
+\bibliographystyle{ijf-apa}
+\bibliography{refs}
+\end{document}

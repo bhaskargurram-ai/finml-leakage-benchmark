@@ -1,34 +1,32 @@
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
-plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9})
+# Drawn at print width (6.5 in); the smallest text is 8 pt.
+plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 8, 'pdf.fonttype': 42})
 C = {'data': '#dbe9f9', 'pipe': '#eef3ea', 'leak': '#fde3d4', 'eval': '#efeafc', 'edge': '#4a4a4a'}
-fig, ax = plt.subplots(figsize=(10, 4.3)); ax.set_xlim(0, 100); ax.set_ylim(0, 46); ax.axis('off')
-def box(x, y, w, h, text, fc, fs=8.5, bold=False):
+fig, ax = plt.subplots(figsize=(6.5, 5.3)); ax.set_xlim(0, 100); ax.set_ylim(0, 82); ax.axis('off')
+def box(x, y, w, h, text, fc, fs=8, bold=False):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.3,rounding_size=1.2', fc=fc, ec=C['edge'], lw=0.8))
-    ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=fs, weight='bold' if bold else 'normal', linespacing=1.25)
-def arrow(x0, y0, x1, y1, style='-|>', color='#4a4a4a', ls='-'):
-    ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle=style, mutation_scale=10, color=color, lw=1.0, linestyle=ls))
-# column 1: data
-box(1, 30, 17, 12, 'Arena A\nGoyal–Welch–Zafirov\n14 predictors, monthly\n1931–2024', C['data'])
-box(1, 15, 17, 12, 'Arena B\n49 FF industries\ndaily, 10 features\n1969–2026', C['data'])
-box(1, 0.5, 17, 11, 'Placebo world\npermuted months/days\n(true skill = 0)', C['data'])
-# column 2: pipeline stages
-stages = [('Feature\nconstruction', 'ALIGN · PUB · HP'), ('Pre-processing\nscope', 'SCALE · FSEL\nENTITY'), ('Model\nselection', 'TUNE · CVSHUF'), ('Evaluation\nwindow', 'START')]
-x = 23
+    ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=fs, weight='bold' if bold else 'normal', linespacing=1.3)
+def arrow(x0, y0, x1, y1, color='#4a4a4a'):
+    ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle='-|>', mutation_scale=9, color=color, lw=1.0))
+ax.text(0.5, 80, '1. Data', fontsize=8.5, weight='bold')
+box(1, 63, 23, 14.5, 'Arena A\nequity premium\n14 predictors, monthly\ntest 1957–2024', C['data'])
+box(26, 63, 23, 14.5, 'Arena B\n49 industries, daily\n10 features\ntest 1991–2026', C['data'])
+box(51, 63, 23, 14.5, 'Arena C\n6 daily return series\nVMD modes + LSTM\ntest 2000–2026', C['data'])
+box(76, 63, 23, 14.5, 'Placebo world\ntarget or day order\npermuted\n(true skill = 0)', C['data'])
+for x in (12.5, 37.5, 62.5, 87.5): arrow(x, 62.3, x, 58.2)
+ax.text(0.5, 55.5, '2. Walk-forward pipeline (periodic refits; data, grids and seeds fixed)', fontsize=8.5, weight='bold')
+stages = [('Feature\nconstruction', 'ALIGN · PUB\nHP · DECOMP'), ('Preprocessing\nscope', 'SCALE · FSEL\nENTITY'), ('Model\nselection', 'TUNE\nCVSHUF · SHUF'), ('Evaluation\nwindow', 'START')]
 for i, (s, ch) in enumerate(stages):
-    box(x, 26, 13, 12, s, C['pipe'], bold=True)
-    box(x, 13, 13, 8, ch, C['leak'], fs=8)
-    arrow(x + 6.5, 21.6, x + 6.5, 25.4, color='#c4501b')
-    if i < 3: arrow(x + 13.6, 32, x + 15.4, 32)
-    x += 16
-ax.text(23, 42.5, 'Walk-forward pipeline (refit yearly; data, grids, seeds fixed)', fontsize=9, weight='bold')
-ax.text(23, 9.0, 'Leakage channels: each switched on/off  →  2$^5$ = 32 configurations per arena', fontsize=8.5, color='#c4501b')
-for yy in [36, 21, 6.5]: arrow(18.6, yy, 22.4, 32 if yy == 36 else (30 if yy == 21 else 28), ls='-')
-# column 3: evaluation
-box(86.5, 29, 13, 13, 'Metrics\n$R^2_{OS}$, Clark–West\nCER, net Sharpe\nIC, DSR, PBO', C['eval'], fs=8)
-box(86.5, 13, 13, 13, 'Attribution\nShapley values\nsolo vs. joint\n+ regime splits', C['eval'], fs=8)
-arrow(85.6, 32, 86.4, 34); arrow(93, 28.4, 93, 26.6)
-box(23, 0.5, 61, 6, 'Output: inflation by channel · placebo false discoveries · regime signatures\n→ PIT-WF protocol and reporting card', '#f6f6f6', fs=8)
-arrow(93, 12.4, 84.6, 4.5)
-plt.savefig('paper/figs/fig1_design.pdf', bbox_inches='tight'); plt.savefig('paper/figs/fig1_design.png', dpi=150, bbox_inches='tight')
+    x = 1 + 25 * i
+    box(x, 42, 23, 10.5, s, C['pipe'], bold=True); box(x, 27.5, 23, 9.5, ch, C['leak'])
+    arrow(x + 11.5, 37.6, x + 11.5, 41.4, color='#c4501b')
+    if i < 3: arrow(x + 23.5, 47.2, x + 25.5, 47.2)
+ax.text(0.5, 23.3, 'Leakage channels (orange), each on or off: 2$^5$ = 32 configurations in Arenas A and B, 2$^4$ = 16 in Arena C', fontsize=8, color='#a8430f')
+ax.text(0.5, 19.3, '3. Evaluation', fontsize=8.5, weight='bold')
+box(1, 1, 30, 15.5, 'Metrics\n$R^2_{OS}$, Clark–West, SPA\nCER, net Sharpe, IC\nDSR, PBO', C['eval'])
+box(35, 1, 30, 15.5, 'Attribution\nShapley values\nsolo vs. joint effects\nblock bootstrap', C['eval'])
+box(69, 1, 30, 15.5, 'Output\ninflation by channel\nplacebo false discoveries\nPIT-WF reporting card', '#f3f3f3')
+arrow(31.6, 8.7, 34.4, 8.7); arrow(65.6, 8.7, 68.4, 8.7)
+plt.savefig('paper/figs/fig1_design.pdf', bbox_inches='tight'); plt.savefig('paper/figs/fig1_design.png', dpi=200, bbox_inches='tight')

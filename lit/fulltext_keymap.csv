@@ -1,0 +1,34 @@
+key,journal,year,doi,eligible
+Zho19,Financial Innovation,2019,10.1186/s40854-019-0138-0,yes
+Tri22,Computational Economics,2022,10.1007/s10614-022-10325-8,yes
+Gun21,Financial Innovation,2021,10.1186/s40854-021-00243-3,yes
+Bal24,Computational Economics,2024,10.1007/s10614-024-10711-4,yes
+Mou25,Quantitative Finance,2025,10.1080/14697688.2026.2720623,yes
+Mag22,Journal of Forecasting,2022,10.1002/for.2955,yes
+Kan25,Financial Innovation,2025,10.1186/s40854-025-00870-0,yes
+Opr26,Computational Economics,2026,10.1007/s10614-026-11338-3,yes
+Dav24,Computational Economics,2024,10.1007/s10614-024-10664-8,yes
+Wei22,Journal of Forecasting,2022,10.1002/for.2922,yes
+Tan25,Computational Economics,2025,10.1007/s10614-025-10919-y,yes
+Sag26,Financial Innovation,2026,10.1186/s40854-026-00954-5,yes
+Yu26,Financial Innovation,2026,10.1186/s40854-026-00927-8,yes
+Sel19,Financial Innovation,2019,10.1186/s40854-019-0131-7,yes
+Tua21,Financial Innovation,2021,10.1186/s40854-021-00269-7,yes
+But21,Quantitative Finance,2021,10.1080/14697688.2022.2162432,yes
+Luo25,Quantitative Finance,2025,10.1080/14697688.2025.2548897,yes
+Tos26,Computational Economics,2026,10.1007/s10614-026-11394-9,yes
+Kha21,Computational Economics,2021,10.1007/s10614-021-10145-2,yes
+Htu24,Financial Innovation,2024,10.1186/s40854-024-00644-0,yes
+Chu24,Financial Innovation,2024,10.1186/s40854-024-00648-w,yes
+Che23,Computational Economics,2023,10.1007/s10614-024-10611-7,yes
+Li22,Financial Innovation,2022,10.1186/s40854-022-00336-7,yes
+Tud25,Financial Innovation,2025,10.1186/s40854-025-00754-3,yes
+Lo23,Quantitative Finance,2023,10.1080/14697688.2023.2203844,yes
+Xu23,Financial Innovation,2023,10.1186/s40854-023-00488-0,yes
+Akg24,Computational Economics,2024,10.1007/s10614-024-10694-2,no
+Ter24,Financial Innovation,2024,10.1186/s40854-023-00520-3,no
+Gar23,Computational Economics,2023,10.1007/s10614-023-10373-8,no
+Bha24,Financial Innovation,2024,10.1186/s40854-023-00604-0,no
+Bus22,International Journal of Forecasting,2022,10.1016/j.ijforecast.2024.12.002,no
+Saa23,Journal of Forecasting,2023,10.1002/for.3168,no
+Pin23,Computational Economics,2023,10.1007/s10614-024-10792-1,no (excluded on title and abstract)

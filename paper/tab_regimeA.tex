@@ -1,21 +1,21 @@
-\begin{table}[t]\centering\small
-\caption{Regime signatures in Arena A. $R^2_{OS}$ (\%) by NBER recession and expansion months, by lagged stock-variance tercile (high = top tercile), and by era, for the clean configuration and with all five channels on. ``Top 5\% is the share of the cumulative squared-error gain over the historical average earned in the best 5\% of months; values above 100\% mean the remaining 95\% of months lose to the benchmark on net. A dash means that the cumulative gain is negative.}\label{tab:regimeA}
+\begin{table}[htbp]\centering\small
+\caption{Regime signatures in Arena A. $R^2_{OS}$ (\%) by NBER recession and expansion months, by lagged stock-variance tercile (high = top tercile), and by era, for the clean configuration and with all five channels on. ``Top 5\%'' is the share of the cumulative squared-error gain over the historical average earned in the best 5\% of months; values above 100\% mean the remaining 95\% of months lose to the benchmark on net. A dash means that the cumulative gain is negative.}\label{tab:regimeA}
 \begin{adjustbox}{max width=\textwidth}
 \begin{tabular}{@{}llrrrrrrrrr@{}}\toprule
 Model & Config. & Full & Rec. & Exp. & High vol & Low vol & 1957--89 & 1990--07 & 2008--24 & Top 5\%\\\midrule
 Combination & Clean & 1.00 & 1.76 & 0.73 & 0.86 & 1.19 & 3.24 & -0.74 & -1.37 & 268\\
- & All on & 2.96 & 2.60 & 3.09 & 2.86 & 3.10 & 4.35 & 3.34 & 0.38 & 96\\
+ & All on & 3.50 & 4.92 & 2.98 & 3.46 & 3.56 & 5.57 & 2.22 & 1.06 & 93\\
 Ridge & Clean & 0.28 & 2.97 & -0.70 & 0.64 & -0.18 & 2.39 & -0.92 & -2.30 & 1795\\
- & All on & 3.03 & 4.25 & 2.59 & 2.84 & 3.27 & 5.49 & 3.39 & -1.33 & 141\\
+ & All on & 4.13 & 7.64 & 2.84 & 5.05 & 2.96 & 6.89 & 1.54 & 1.55 & 130\\
 Lasso & Clean & 0.57 & 4.14 & -0.73 & 1.50 & -0.61 & 1.65 & -0.68 & -0.23 & 765\\
- & All on & 2.65 & 2.38 & 2.75 & 3.09 & 2.09 & 3.51 & 1.40 & 2.19 & 141\\
+ & All on & 3.98 & 9.81 & 1.85 & 5.43 & 2.13 & 6.19 & 1.07 & 2.56 & 158\\
 PCR & Clean & 0.09 & 4.73 & -1.61 & 1.11 & -1.21 & 2.82 & -3.71 & -1.50 & 7285\\
- & All on & 3.62 & 4.81 & 3.18 & 4.24 & 2.81 & 6.71 & 1.60 & 0.06 & 154\\
+ & All on & 3.48 & 8.26 & 1.73 & 5.63 & 0.74 & 6.47 & 1.55 & 0.01 & 229\\
 Random forest & Clean & -1.92 & -5.40 & -0.65 & -2.81 & -0.79 & 3.32 & -3.21 & -9.64 & ---\\
- & All on & 3.03 & 3.02 & 3.03 & 2.86 & 3.24 & 4.36 & 2.29 & 1.39 & 116\\
-LightGBM & Clean & -3.70 & -11.16 & -0.97 & -5.75 & -1.08 & 1.55 & -3.36 & -12.69 & ---\\
- & All on & 1.40 & 2.94 & 0.85 & 1.13 & 1.76 & 2.49 & 0.00 & 0.71 & 332\\
-Best of all & Clean & -4.07 & -9.52 & -2.08 & -5.97 & -1.65 & 0.16 & -2.62 & -12.25 & ---\\
- & All on & 3.62 & 4.81 & 3.18 & 4.24 & 2.81 & 6.71 & 1.60 & 0.06 & 154\\
+ & All on & 3.68 & 6.57 & 2.63 & 3.58 & 3.82 & 6.67 & 0.68 & 1.06 & 162\\
+LightGBM & Clean & -4.38 & -12.73 & -1.33 & -6.06 & -2.24 & 0.85 & -4.13 & -13.28 & ---\\
+ & All on & 1.62 & 5.03 & 0.38 & 1.17 & 2.20 & 4.87 & -2.85 & -0.29 & 440\\
+Best of grid & Clean & -4.53 & -10.91 & -2.19 & -6.48 & -2.03 & -0.66 & -2.59 & -12.48 & ---\\
+ & All on & 4.13 & 7.64 & 2.84 & 5.05 & 2.96 & 6.89 & 1.54 & 1.55 & 130\\
 \bottomrule\end{tabular}
 \end{adjustbox}\end{table}

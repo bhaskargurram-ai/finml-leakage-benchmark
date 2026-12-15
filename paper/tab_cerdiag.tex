@@ -1,0 +1,21 @@
+\begin{sidewaystable}\centering\small
+\caption{Arena A, clean configuration: anatomy of the CER gain. CER level and gain over the historical-average strategy (\% per year), mean and standard deviation of the equity weight, share of months at the bounds, correlation between the weight and the realised excess return, the gain of a constant-weight strategy with the model's mean weight (level effect), and the gain without the $[0,1.5]$ bounds.}\label{tab:cerdiag}
+\begin{adjustbox}{max width=\textheight}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}\toprule
+Forecast & $R^2_{OS}$ & CER & Gain & Mean $w$ & S.d.\ $w$ & $w=0$ & $w=1.5$ & Corr($w$, $r$) & Level effect & Unbounded gain\\\midrule
+Historical average & 0.00 & 6.88 & 0.00 & 1.16 & 0.33 & 0.00 & 0.38 & -0.06 & -- & 0.00\\
+OLS (6 screened) & -3.49 & 9.80 & 2.92 & 1.02 & 0.60 & 0.18 & 0.50 & 0.09 & 1.13 & -28.67\\
+Ridge & 0.28 & 9.61 & 2.73 & 1.06 & 0.53 & 0.12 & 0.46 & 0.08 & 1.14 & -2.93\\
+Lasso & 0.57 & 9.25 & 2.37 & 1.02 & 0.52 & 0.11 & 0.40 & 0.07 & 1.13 & 1.75\\
+Elastic net & 0.63 & 9.35 & 2.47 & 1.06 & 0.51 & 0.11 & 0.43 & 0.07 & 1.14 & 1.53\\
+PCR & 0.09 & 10.12 & 3.24 & 1.00 & 0.60 & 0.18 & 0.45 & 0.10 & 1.12 & -4.25\\
+Random forest & -1.92 & 9.44 & 2.56 & 0.95 & 0.62 & 0.20 & 0.43 & 0.08 & 1.09 & -31.51\\
+LightGBM & -4.38 & 9.00 & 2.12 & 0.92 & 0.63 & 0.22 & 0.43 & 0.07 & 1.05 & -44.89\\
+MLP & -17.21 & 9.12 & 2.23 & 0.92 & 0.64 & 0.25 & 0.44 & 0.07 & 1.06 & -99.81\\
+Combination & 1.00 & 9.25 & 2.37 & 1.12 & 0.45 & 0.05 & 0.44 & 0.07 & 1.14 & 0.06\\
+Best of grid (35) & -4.53 & 8.88 & 2.00 & 1.00 & 0.56 & 0.16 & 0.43 & 0.06 & 1.12 & -46.76\\
+Best of grid (28) & -0.24 & 9.26 & 2.38 & 1.01 & 0.55 & 0.15 & 0.43 & 0.07 & 1.13 & 0.30\\
+Constant weight 1 & -- & 8.00 & 1.12 & 1.00 & 0.00 & -- & -- & -- & -- & --\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{sidewaystable}

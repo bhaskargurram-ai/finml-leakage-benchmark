@@ -1,0 +1,171 @@
+{
+"Zho19": {
+"pass1": [
+"full_sample_preproc",
+"two_sided"
+],
+"both": [
+"full_sample_preproc",
+"two_sided",
+"test_tuning_confirmed_pass2"
+]
+},
+"Tri22": {
+"pass1": [
+"full_sample_preproc",
+"two_sided"
+],
+"both": [
+"full_sample_preproc",
+"two_sided"
+]
+},
+"Gun21": {
+"pass1": [],
+"both": []
+},
+"Bal24": {
+"pass1": [
+"tuning_test_or_unclear"
+],
+"both": [
+"test_tuning_confirmed_pass2"
+]
+},
+"Mou25": {
+"pass1": [],
+"both": []
+},
+"Mag22": {
+"pass1": [],
+"both": []
+},
+"Kan25": {
+"pass1": [],
+"both": []
+},
+"Opr26": {
+"pass1": [],
+"both": [
+"test_tuning_confirmed_pass2"
+]
+},
+"Dav24": {
+"pass1": [
+"shuffled_or_kfold",
+"tuning_test_or_unclear"
+],
+"both": [
+"shuffled_or_kfold"
+]
+},
+"Wei22": {
+"pass1": [
+"tuning_test_or_unclear"
+],
+"both": [
+"test_tuning_confirmed_pass2"
+]
+},
+"Tan25": {
+"pass1": [
+"shuffled_or_kfold",
+"full_sample_preproc",
+"tuning_test_or_unclear"
+],
+"both": [
+"full_sample_preproc",
+"test_tuning_confirmed_pass2"
+]
+},
+"Sag26": {
+"pass1": [],
+"both": []
+},
+"Yu26": {
+"pass1": [],
+"both": []
+},
+"Sel19": {
+"pass1": [
+"shuffled_or_kfold"
+],
+"both": [
+"shuffled_or_kfold"
+]
+},
+"Tua21": {
+"pass1": [],
+"both": []
+},
+"But21": {
+"pass1": [],
+"both": []
+},
+"Luo25": {
+"pass1": [],
+"both": []
+},
+"Tos26": {
+"pass1": [
+"tuning_test_or_unclear"
+],
+"both": []
+},
+"Kha21": {
+"pass1": [],
+"both": []
+},
+"Htu24": {
+"pass1": [
+"tuning_test_or_unclear"
+],
+"both": []
+},
+"Chu24": {
+"pass1": [],
+"both": []
+},
+"Che23": {
+"pass1": [
+"shuffled_or_kfold",
+"full_sample_preproc",
+"tuning_test_or_unclear"
+],
+"both": [
+"shuffled_or_kfold",
+"full_sample_preproc"
+]
+},
+"Li22": {
+"pass1": [
+"full_sample_preproc",
+"two_sided"
+],
+"both": [
+"full_sample_preproc",
+"two_sided"
+]
+},
+"Tud25": {
+"pass1": [
+"tuning_test_or_unclear"
+],
+"both": []
+},
+"Lo23": {
+"pass1": [],
+"both": [
+"test_tuning_confirmed_pass2"
+]
+},
+"Xu23": {
+"pass1": [
+"full_sample_preproc",
+"two_sided"
+],
+"both": [
+"full_sample_preproc"
+]
+}
+}

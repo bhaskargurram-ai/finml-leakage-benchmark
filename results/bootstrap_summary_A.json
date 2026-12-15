@@ -1,0 +1,27 @@
+{
+ "clean_excl0": 1,
+ "clean_pos_excl0": 0,
+ "all_pos_excl0": 6,
+ "n_fam": 9,
+ "clean_pos_excl0_fams": [],
+ "all_pos_excl0_fams": [
+  "ridge",
+  "lasso",
+  "enet",
+  "pcr",
+  "rf",
+  "comb"
+ ],
+ "total_pos_excl0_fams": [
+  "ridge",
+  "lasso",
+  "enet",
+  "pcr",
+  "rf",
+  "lgbm",
+  "mlp",
+  "comb",
+  "best",
+  "best28"
+ ]
+}

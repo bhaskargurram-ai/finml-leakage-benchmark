@@ -4,14 +4,22 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import r2_os, clark_west, cer_gain, shapley
 
 CH = ['SCALE', 'PUB', 'HP', 'FSEL', 'TUNE']
-FAM = ['ols', 'ridge', 'lasso', 'enet', 'pcr', 'rf', 'lgbm', 'mlp', 'comb', 'best']
+FAM = ['ols', 'ridge', 'lasso', 'enet', 'pcr', 'rf', 'lgbm', 'mlp', 'comb', 'best', 'best28']
+PROC = os.environ.get('PROC', 'data/proc')
+NO_RF_MLP = ('rf', 'mlp')   # 'best28': selection over the 28 grid points shared with the placebo runs
+_PRE = {}
+
+def fam_idx(G, fam):
+    if fam == 'best': return list(range(len(G)))
+    if fam == 'best28': return [i for i, g in enumerate(G) if g[0] not in NO_RF_MLP]
+    return [i for i, g in enumerate(G) if g[0] == fam]
 
 def load(path):
     res = pickle.load(open(path, 'rb'))
     return {(r['scale'], r['pub'], r['hp'], r['fsel']): r for r in res}
 
 def series(r, fam, tune):
-    G = r['grid']; idx = [i for i, g in enumerate(G) if (fam == 'best' or g[0] == fam)]
+    G = r['grid']; idx = fam_idx(G, fam)
     y, ha = r['y'], r['ha']
     if tune:   # ex-post selection on the test period
         best = max(idx, key=lambda i: r2_os(y, r['preds'][i], ha)); return r['preds'][best], [best]
@@ -20,20 +28,26 @@ def series(r, fam, tune):
         b = min(idx, key=lambda i: r['valmse'][i][k]); m = yrs == Y; out[m] = r['preds'][b][m]; chosen.append(b)
     return out, chosen
 
+def var_hat_from(r):
+    """Variance forecast for month t: sample variance of the 60 monthly excess returns ending in t-1.
+    The pre-1957 history comes from the real data, so no out-of-sample return enters its own variance forecast.
+    (In placebo runs the first 60 months blend the real pre-1957 history with the permuted series.)"""
+    if 'pre' not in _PRE:
+        gw = pd.read_pickle(f'{PROC}/gw_monthly.pkl'); _PRE['pre'] = (gw.CRSP_SPvw - gw.Rfree).loc['1927-01':'1956-12'].values
+    s = pd.Series(np.r_[_PRE['pre'], r['rex']])
+    return s.rolling(60).var().shift(1).values[-len(r['rex']):]
+
 def metrics(r, f):
     y, ha, rex, rf = r['y'], r['ha'], r['rex'], r['rf']
-    var_hat = pd.Series(rex).rolling(60, min_periods=24).var().shift(1).bfill().values  # not used for selection
-    # forecasts are log excess returns; convert to simple approx for CER: e^{f}-1
+    var_hat = var_hat_from(r)
+    # forecasts are log excess returns; convert to simple returns for the CER: e^{f}-1
     t, p = clark_west(y, f, ha)
     return dict(r2=100 * r2_os(y, f, ha), cw_t=t, cw_p=p, cer=cer_gain(rex, np.expm1(f), np.expm1(ha), rf, var_hat))
-
-def var_hat_from(r):
-    return pd.Series(r['rex']).rolling(60, min_periods=24).var().shift(1).bfill().values
 
 def all_cells(R):
     rows = []
     for key, r in R.items():
-        fams = [f for f in FAM if f == 'best' or any(g[0] == f for g in r['grid'])]
+        fams = [f for f in FAM if f in ('best', 'best28') or any(g[0] == f for g in r['grid'])]
         for tune in [0, 1]:
             for fam in fams:
                 f, _ = series(r, fam, tune)

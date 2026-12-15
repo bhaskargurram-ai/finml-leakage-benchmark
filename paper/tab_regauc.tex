@@ -1,0 +1,17 @@
+\begin{table}[htbp]\centering\small
+\caption{Does regime uniformity separate leaky from clean pipelines? For every configuration and model family, the metric ($R^2_{OS}$ in Arena A, gross Sharpe ratio in Arena B) is computed in NBER states, volatility terciles and eras. Scores: the mean max--min range across the three partitions (lower is more uniform); the range divided by the absolute full-sample value (Arena B, where levels differ by an order of magnitude); the worst subsample value; and the share of subsamples with a positive value. Each entry is the AUC, the probability that a leaky configuration looks more uniform than the clean configuration of the same family (0.5 means no information); $n$ is the number of leaky family--configuration pairs.}\label{tab:regauc}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+Arena & Leaky configurations compared with clean & $n$ & Range & Relative range & Worst subsample & Share positive\\\midrule
+A & any channel on & 310 & 0.53 & -- & 0.80 & 0.76\\
+A & only timing/smoothing on (PUB, HP) & 30 & 0.43 & -- & 0.60 & 0.75\\
+A & only selection on (FSEL, TUNE) & 30 & 0.77 & -- & 0.87 & 0.57\\
+A & HP on & 160 & 0.34 & -- & 0.76 & 0.97\\
+A & HP off, other on & 150 & 0.74 & -- & 0.84 & 0.53\\
+A & all five on & 10 & 0.30 & -- & 1.00 & 1.00\\
+B & any channel on & 93 & 0.10 & 0.75 & 0.82 & 0.66\\
+B & ALIGN on (timing) & 48 & 0.00 & 1.00 & 1.00 & 0.67\\
+B & ALIGN off, selection/entity on & 45 & 0.20 & 0.49 & 0.62 & 0.66\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{table}

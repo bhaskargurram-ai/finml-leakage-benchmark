@@ -1,0 +1,14 @@
+\begin{sidewaystable}\centering\small
+\caption{Arena B: sampling uncertainty of the subtle channels. Clean annualised Sharpe ratio and the change in the Sharpe ratio when one channel, or all four, is switched on (ALIGN off), with 95\% intervals from a paired moving-block bootstrap of weekly returns (13-week blocks, 2{,}000 draws; the same weeks are drawn for the clean and the leaky strategy).}\label{tab:bootB}
+\begin{adjustbox}{max width=\textheight}
+\begin{tabular}{@{}llrlrlrlrlrlrl@{}}\toprule
+ & & \multicolumn{2}{c}{Clean level} & \multicolumn{2}{c}{$\Delta$ ENTITY} & \multicolumn{2}{c}{$\Delta$ FSEL} & \multicolumn{2}{c}{$\Delta$ CVSHUF} & \multicolumn{2}{c}{$\Delta$ TUNE} & \multicolumn{2}{c}{All four}\\\midrule
+Ridge & Gross & 0.40 & [0.09, 0.74] & -0.01 & [-0.07, 0.04] & 0.08 & [-0.03, 0.23] & 0.03 & [-0.05, 0.12] & 0.06 & [-0.03, 0.15] & 0.14 & [0.00, 0.31]\\
+ & Net & -0.15 & [-0.46, 0.16] & 0.00 & [-0.06, 0.05] & 0.07 & [-0.05, 0.22] & 0.00 & [-0.08, 0.09] & 0.04 & [-0.05, 0.13] & 0.08 & [-0.04, 0.24]\\
+LightGBM & Gross & 0.40 & [0.10, 0.75] & 0.39 & [0.15, 0.62] & 0.00 & [-0.25, 0.27] & 0.06 & [-0.14, 0.26] & 0.11 & [-0.03, 0.24] & 0.20 & [-0.07, 0.48]\\
+ & Net & -0.26 & [-0.56, 0.07] & 0.34 & [0.12, 0.57] & -0.01 & [-0.26, 0.26] & -0.08 & [-0.28, 0.10] & 0.14 & [0.01, 0.28] & 0.21 & [-0.06, 0.50]\\
+Best of grid & Gross & 0.46 & [0.14, 0.80] & 0.00 & [-0.15, 0.15] & -0.14 & [-0.32, 0.06] & 0.00 & [-0.34, 0.31] & 0.00 & [-0.19, 0.21] & 0.14 & [-0.12, 0.40]\\
+ & Net & -0.13 & [-0.44, 0.19] & -0.02 & [-0.17, 0.12] & -0.14 & [-0.33, 0.06] & -0.22 & [-0.54, 0.08] & 0.01 & [-0.17, 0.22] & 0.08 & [-0.18, 0.34]\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{sidewaystable}

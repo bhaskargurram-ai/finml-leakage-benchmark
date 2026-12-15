@@ -1,16 +1,20 @@
-\begin{table}[t]\centering\small
-\caption{Arena A: sampling uncertainty. Point estimates of $R^2_{OS}$ (\%) and of the inflation $\Delta$ from the clean to the all-channels configuration, with 95\% moving-block bootstrap intervals (12-month blocks, 2{,}000 draws; months resampled jointly across configurations, forecasts held fixed). The last columns give the share of draws in which $\Delta\le 0$ and the bootstrap intervals of the two largest Shapley contributions.}\label{tab:bootA}
-\begin{adjustbox}{max width=\textwidth}
-\begin{tabular}{@{}lrlrlrlrll@{}}\toprule
-Model & Clean & 95\% CI & All on & 95\% CI & $\Delta$ & 95\% CI & $P(\Delta\le0)$ & \multicolumn{2}{l}{Largest channels: $\phi$ [95\% CI]}\\\midrule
-Ridge & 0.28 & [-2.19, 2.83] & 3.03 & [0.58, 5.54] & 2.75 & [0.09, 5.92] & 0.021 & TUNE 2.19 [-0.56, 6.87] & FSEL 1.16 [0.24, 1.98]\\
-Lasso & 0.57 & [-1.52, 2.55] & 2.65 & [1.42, 4.28] & 2.08 & [-0.06, 4.74] & 0.026 & HP 0.97 [-0.53, 2.94] & TUNE 0.71 [-0.72, 2.63]\\
-Elastic net & 0.63 & [-1.69, 2.81] & 2.44 & [0.32, 4.81] & 1.81 & [-0.69, 4.90] & 0.072 & TUNE 2.12 [-0.81, 7.11] & HP -0.70 [-6.57, 3.46]\\
-PCR & 0.09 & [-3.23, 3.16] & 3.62 & [0.40, 6.91] & 3.53 & [0.97, 7.16] & 0.004 & HP 2.34 [-0.71, 5.80] & TUNE 1.99 [-0.36, 6.05]\\
-Random forest & -1.92 & [-7.15, 2.16] & 3.03 & [1.50, 4.91] & 4.95 & [1.23, 9.80] & 0.003 & HP 2.85 [-0.27, 6.90] & FSEL 1.91 [0.66, 3.13]\\
-LightGBM & -3.70 & [-9.44, 0.70] & 1.40 & [-0.97, 3.99] & 5.10 & [0.27, 11.08] & 0.018 & HP 3.37 [-0.47, 8.35] & FSEL 1.67 [-0.11, 3.45]\\
-Combination & 1.00 & [-0.61, 2.57] & 2.96 & [1.89, 4.41] & 1.96 & [0.88, 3.49] & 0.001 & HP 1.29 [0.18, 2.84] & FSEL 0.71 [0.39, 1.00]\\
-Best of grid & -4.07 & [-10.96, 1.19] & 3.62 & [0.40, 6.91] & 7.68 & [3.24, 13.04] & 0.000 & TUNE 9.27 [1.36, 23.42] & HP -1.56 [-10.97, 4.76]\\
+\begin{sidewaystable}\centering\small
+\caption{Arena A: sampling uncertainty. Point estimates of $R^2_{OS}$ (\%) and of the inflation $\Delta$ from the clean to the all-channels configuration, with 95\% moving-block bootstrap intervals (12-month blocks, 2{,}000 draws; months resampled jointly across configurations). Validation-tuned forecasts are held fixed; whenever TUNE is on, the test-set winner is re-selected inside each bootstrap draw, so the intervals include the uncertainty of the selection step. $P(\Delta\le0)$ is the share of draws in which the all-channels configuration does not beat the clean one. The last three columns give the intervals of the Shapley contributions of HP, FSEL and TUNE.}\label{tab:bootA}
+\begin{adjustbox}{max width=\textheight}
+\begin{tabular}{@{}lrlrlrlrlll@{}}\toprule
+ & \multicolumn{2}{c}{Clean} & \multicolumn{2}{c}{All channels on} & \multicolumn{3}{c}{Inflation $\Delta$} & \multicolumn{3}{c}{Shapley contribution, 95\% CI}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(l){9-11}
+Model & $R^2_{OS}$ & 95\% CI & $R^2_{OS}$ & 95\% CI & $\Delta$ & 95\% CI & $P(\Delta\le0)$ & HP & FSEL & TUNE\\\midrule
+OLS (6 screened) & -3.49 & [-9.10, 1.07] & 1.94 & [-1.96, 5.28] & 5.43 & [-0.26, 11.51] & 0.033 & [-4.78, 9.05] & [-1.80, 10.68] & [0.00, 0.00]\\
+Ridge & 0.28 & [-2.19, 2.83] & 4.13 & [1.65, 6.94] & 3.85 & [1.77, 6.45] & 0.000 & [-3.02, 5.04] & [-0.79, 4.00] & [-0.15, 3.30]\\
+Lasso & 0.57 & [-1.52, 2.55] & 3.98 & [1.65, 6.72] & 3.41 & [1.21, 5.88] & 0.001 & [-2.48, 4.37] & [-0.67, 3.04] & [0.20, 2.97]\\
+Elastic net & 0.63 & [-1.69, 2.81] & 4.08 & [1.77, 6.63] & 3.45 & [1.24, 6.03] & 0.001 & [-3.30, 4.26] & [-0.84, 3.55] & [0.26, 3.54]\\
+PCR & 0.09 & [-3.23, 3.16] & 3.48 & [1.19, 7.66] & 3.39 & [1.45, 6.84] & 0.001 & [1.78, 5.67] & [-1.50, 0.49] & [0.04, 1.95]\\
+Random forest & -1.92 & [-7.15, 2.16] & 3.68 & [0.62, 6.60] & 5.60 & [1.65, 9.95] & 0.001 & [1.59, 8.94] & [-0.51, 1.35] & [-0.38, 0.60]\\
+LightGBM & -4.38 & [-10.47, 0.36] & 1.62 & [-2.31, 5.10] & 6.01 & [0.28, 12.02] & 0.020 & [0.03, 11.11] & [-1.53, 1.22] & [0.31, 1.56]\\
+MLP & -17.21 & [-30.19, -6.91] & -1.93 & [-7.19, 2.67] & 15.28 & [4.01, 28.79] & 0.001 & [6.10, 24.92] & [-8.57, 1.49] & [0.63, 5.09]\\
+Combination & 1.00 & [-0.61, 2.57] & 3.50 & [1.80, 5.03] & 2.50 & [1.52, 3.49] & 0.000 & [1.32, 3.25] & [-0.15, 0.71] & [0.00, 0.00]\\\midrule
+Best of grid (35) & -4.53 & [-11.41, 0.85] & 4.13 & [2.17, 7.75] & 8.66 & [4.33, 14.95] & 0.000 & [-0.74, 5.65] & [0.04, 4.69] & [1.41, 6.22]\\
+Best of grid (28) & -0.24 & [-3.03, 2.42] & 4.13 & [2.17, 7.73] & 4.37 & [1.90, 8.44] & 0.000 & [-2.14, 4.97] & [-0.62, 3.04] & [0.31, 3.86]\\
 \bottomrule\end{tabular}
 \end{adjustbox}
-\end{table}
+\end{sidewaystable}
