@@ -8,3 +8,4 @@ authors:
 version: 1.2.0
 license: MIT
 repository-code: "https://github.com/bhaskargurram-ai/finml-leakage-benchmark"
+doi: 10.5281/zenodo.25249736
