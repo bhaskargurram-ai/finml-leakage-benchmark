@@ -1,6 +1,6 @@
 # "Evaluation leakage in financial machine learning: A factorial benchmark, literature audit, and walk-forward protocol"
 
-Public code: https://github.com/bhaskargurram-ai/finml-leakage-benchmark (archived release v1.3.1: https://doi.org/10.5281/zenodo.25257582). Author: Bhaskar Gurram.
+Public code: https://github.com/bhaskargurram-ai/finml-leakage-benchmark (archived release v1.3.2: https://doi.org/10.5281/zenodo.25258805). Author: Bhaskar Gurram.
 
 ## Contents
 - `code/`: the full pipeline. `run_all.sh` reproduces every number, table and figure on a 4-core CPU in about nine hours (Arena C needs `torch` and `vmdpy`).
