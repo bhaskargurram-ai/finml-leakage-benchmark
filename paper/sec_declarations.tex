@@ -1,8 +1,14 @@
+\ifdefined\AnonVersion
+\section*{Data availability}
+All data are public: the Kenneth R.\ French Data Library, the Goyal--Welch--Zafirov predictor data and FRED (USREC, VIXCLS). Code that reproduces every table and figure, the result files and the coded literature audit are publicly archived; the link is withheld for anonymous review and given on the title page.
+
+\else
 \section*{Data availability}
 All data are public: the Kenneth R.\ French Data Library, the Goyal--Welch--Zafirov predictor data and FRED (USREC, VIXCLS). Code that downloads the data, verifies checksums and reproduces every table and figure, together with the result files behind every reported number and the coded literature audit, is publicly available at \url{https://github.com/bhaskargurram-ai/finml-leakage-benchmark} and archived on Zenodo (release v1.0.0, doi:~\href{https://doi.org/10.5281/zenodo.25144769}{10.5281/zenodo.25144769}).
+\fi
 
 \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
-During the preparation of this work the author used Claude (Anthropic) to help write and run the analysis code and to draft and edit the text, OpenAI GPT-5.4-mini to critique draft versions of the manuscript, and an AI literature tool (Undermind) to help screen and code the full texts in the audit of Section~\ref{sec:audit}. All empirical results come from the released code applied to public data; no AI tool generated data, and every figure is drawn programmatically from the result files. After using these tools the author reviewed and edited the content, checked the reported numbers against the code output, and takes full responsibility for the content of the publication.
+Generative AI tools were used to assist with writing and running the analysis code, screening the full texts in the audit of Section~\ref{sec:audit}, manuscript drafting, language refinement and editorial improvements. No AI tool generated data, and every figure is drawn programmatically from the result files. All content was reviewed and validated by the author, who takes full responsibility for the final manuscript.
 
 \section*{Funding}
 This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
@@ -10,5 +16,7 @@ This research did not receive any specific grant from funding agencies in the pu
 \section*{Declaration of competing interest}
 The author declares no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 
+\ifdefined\AnonVersion\else
 \section*{CRediT authorship contribution statement}
 Bhaskar Gurram: Conceptualization, Methodology, Software, Formal analysis, Data curation, Writing -- original draft, Writing -- review \& editing, Visualization.
+\fi
