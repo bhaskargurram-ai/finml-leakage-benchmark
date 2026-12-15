@@ -27,7 +27,7 @@ bash code/run_all.sh        # run from the repository root
 ## Main numbers
 - **Arena A.** Clean R²_OS ranges from −3.7% to 1.0% (combination forecast 1.00%, Clark–West p = 0.005). With every channel on, the validation-selected "best" forecast moves from −4.07% to 3.62%: an inflation of 7.7 points, 95% block-bootstrap CI 3.2–13.0. Test-set selection and two-sided detrending dominate; full-sample scaling contributes about zero.
 - **Arena B.** Clean ML earns a gross Sharpe ratio of about 0.46 and breaks even at about 8 bp. Shuffled cross-validation inflates LightGBM's validation IC to 14.7% against 2.2% out of sample. A one-bar timing error (ALIGN) gives a net Sharpe ratio of 7.8 that passes the deflated Sharpe ratio test.
-- **Placebo.** In 20 null worlds for Arena A, the leaky pipeline has positive R²_OS in 80% and a 5% Clark–West rejection in 25%. In five null worlds for Arena B, the four subtle channels raise the gross Sharpe ratio from 0.01 to 0.19 on average.
+- **Placebo.** In 100 null worlds for Arena A, the leaky pipeline has positive R²_OS in 84% and a 5% Clark–West rejection in 31%. In five null worlds for Arena B, the four subtle channels raise the gross Sharpe ratio from 0.01 to 0.19 on average.
 
 ## Citation
 Software archive: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144769.svg)](https://doi.org/10.5281/zenodo.25144769)

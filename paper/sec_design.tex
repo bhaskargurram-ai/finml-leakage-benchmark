@@ -40,7 +40,7 @@ Not all channels are leakage in the narrow sense. ALIGN, PUB, HP, SCALE, FSEL an
 
 \subsection{The placebo world}
 
-To measure how much ``performance'' a channel can manufacture when there is nothing to find, we re-run the full factorial on data with no predictability. In Arena A we randomly permute the months of the target relative to the predictors (20 permutations, linear models, PCR, LightGBM and the combination forecast). In Arena B we randomly permute the order of trading days before computing features and targets, which keeps the cross-sectional covariance of returns intact but removes all time-series structure (five permutations of the configurations without ALIGN, two of the full factorial). In both cases the true out-of-sample $R^2$ is at most zero and the true Sharpe ratio is zero, so any positive value measures pure leakage or selection.
+To measure how much ``performance'' a channel can manufacture when there is nothing to find, we re-run the full factorial on data with no predictability. In Arena A we randomly permute the months of the target relative to the predictors (100 permutations, linear models, PCR, LightGBM and the combination forecast). In Arena B we randomly permute the order of trading days before computing features and targets, which keeps the cross-sectional covariance of returns intact but removes all time-series structure (five permutations of the configurations without ALIGN, two of the full factorial). In both cases the true out-of-sample $R^2$ is at most zero and the true Sharpe ratio is zero, so any positive value measures pure leakage or selection.
 
 \subsection{Attribution}
 

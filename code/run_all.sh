@@ -5,7 +5,7 @@ bash code/download_data.sh
 mkdir -p data/proc results paper/figs
 python3 code/load_data.py data/raw data/proc
 python3 code/arenaA.py data/proc results                      # Arena A, real data (~15 min)
-bash code/run_placeboA.sh                                      # Arena A, 20 null worlds (~40 min)
+bash code/run_placeboA.sh; bash code/run_placeboA_ext.sh      # Arena A, 100 null worlds (~2 h)
 python3 code/analyze_A.py results/arenaA_real.pkl results
 python3 code/regime_A.py data/proc results
 python3 code/placebo_A_summary.py results

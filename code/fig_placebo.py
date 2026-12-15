@@ -17,6 +17,6 @@ for ax, fam, title in zip(axes, ['best', 'ridge'], ['(a) Best of 35 grid points'
         ax.scatter(i, r, marker='D', s=26, color='#f47230', edgecolor='white', lw=0.8, zorder=5)
     ax.axhline(0, color='#555', lw=0.8); ax.set_xticks(range(len(pick))); ax.set_xticklabels([l for _, l in pick], fontsize=7.2)
     ax.set_title(title, loc='left', fontsize=9); ax.set_ylabel(r'$R^2_{OS}$ (%)')
-axes[0].legend(handles=[Line2D([], [], marker='o', color='#9aa0a6', ls='', ms=4, label='Null world (20 seeds)'), Line2D([], [], color='#257de0', lw=2, label='Null-world mean'),
+axes[0].legend(handles=[Line2D([], [], marker='o', color='#9aa0a6', ls='', ms=4, label=f'Null world ({P.seed.nunique()} seeds)'), Line2D([], [], color='#257de0', lw=2, label='Null-world mean'),
                Line2D([], [], marker='D', color='#f47230', ls='', ms=5, label='Real data')], fontsize=7, loc='upper left', frameon=False)
 plt.tight_layout(); plt.savefig(f'{FIG}/fig5_placebo.pdf', bbox_inches='tight'); plt.savefig(f'{FIG}/fig5_placebo.png', dpi=150, bbox_inches='tight')
