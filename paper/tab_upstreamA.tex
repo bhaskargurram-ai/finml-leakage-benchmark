@@ -1,0 +1,17 @@
+\begin{table}[htbp]\centering\small
+\caption{Arena A: upstream placebo, 100 permutations. The months of the market return are permuted, the price index and the three valuation ratios that contain it are rebuilt, and the filters are re-run. Mean $R^2_{OS}$ (\%), share of null worlds with a positive $R^2_{OS}$ (\%) and share in which the Clark--West test rejects at the 5\% level (\%). ``HP effect'' is the mean within-world change in $R^2_{OS}$ when the two-sided filter replaces the one-sided one, with its 5th and 95th percentiles.}\label{tab:upstreamA}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lrrrrrrrrrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{HP alone} & \multicolumn{3}{c}{FSEL and TUNE} & \multicolumn{3}{c}{HP, FSEL and TUNE} & HP effect\\\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(l){14-14}
+Model & Mean & $>0$ & CW & Mean & $>0$ & CW & Mean & $>0$ & CW & Mean & $>0$ & CW & Mean [5\%, 95\%]\\\midrule
+OLS & -2.32 & 0 & 6 & 1.86 & 91 & 100 & -1.22 & 5 & 15 & 2.82 & 99 & 100 & 4.17 [2.29, 6.15]\\
+Ridge & -0.64 & 6 & 4 & 2.24 & 98 & 100 & 0.14 & 71 & 20 & 3.57 & 100 & 100 & 2.89 [1.58, 4.36]\\
+Lasso & -0.54 & 12 & 4 & 2.45 & 99 & 100 & 0.08 & 32 & 13 & 3.53 & 100 & 100 & 2.99 [1.46, 4.49]\\
+Elastic net & -0.57 & 11 & 5 & 2.38 & 100 & 100 & 0.08 & 38 & 16 & 3.54 & 100 & 100 & 2.94 [1.26, 4.60]\\
+PCR & -1.09 & 4 & 7 & 2.50 & 99 & 100 & 0.06 & 50 & 27 & 3.70 & 100 & 100 & 3.59 [1.93, 5.51]\\
+LightGBM & -2.41 & 2 & 8 & 1.38 & 86 & 100 & -1.37 & 6 & 13 & 2.39 & 100 & 100 & 3.80 [1.88, 5.94]\\
+Combination & -0.12 & 23 & 5 & 2.12 & 100 & 100 & 0.10 & 70 & 23 & 2.28 & 100 & 100 & 2.25 [1.54, 3.03]\\
+Best of grid (28) & -1.13 & 1 & 7 & 2.05 & 96 & 99 & 0.24 & 79 & 30 & 3.87 & 100 & 100 & 3.18 [1.23, 5.04]\\
+\bottomrule\end{tabular}
+\end{adjustbox}
+\end{table}

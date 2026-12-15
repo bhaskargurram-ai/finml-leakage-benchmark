@@ -11,9 +11,9 @@ def box(x, y, w, h, text, fc, fs=8, bold=False):
 def arrow(x0, y0, x1, y1, color='#4a4a4a'):
     ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle='-|>', mutation_scale=9, color=color, lw=1.0))
 ax.text(0.5, 80, '1. Data', fontsize=8.5, weight='bold')
-box(1, 63, 23, 14.5, 'Arena A\nequity premium\n14 predictors, monthly\ntest 1957–2024', C['data'])
+box(1, 63, 23, 14.5, 'Arena A\nequity premium\n14 predictors\ntest 1957–2024', C['data'])
 box(26, 63, 23, 14.5, 'Arena B\n49 industries, daily\n10 features\ntest 1991–2026', C['data'])
-box(51, 63, 23, 14.5, 'Arena C\n6 daily return series\nVMD modes + LSTM\ntest 2000–2026', C['data'])
+box(51, 63, 23, 14.5, 'Arena C\n6 daily series\nVMD + LSTM\ntest 2000–2026', C['data'])
 box(76, 63, 23, 14.5, 'Placebo world\ntarget or day order\npermuted\n(true skill = 0)', C['data'])
 for x in (12.5, 37.5, 62.5, 87.5): arrow(x, 62.3, x, 58.2)
 ax.text(0.5, 55.5, '2. Walk-forward pipeline (periodic refits; data, grids and seeds fixed)', fontsize=8.5, weight='bold')

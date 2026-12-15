@@ -13,14 +13,16 @@ PROC, OUT, SER = sys.argv[1], sys.argv[2], sys.argv[3]; SEED = int(sys.argv[4]) 
 K, W, LMAX, ALPHA = 5, 256, 20, 2000.0
 TRAIN, VALFRAC, STEP_Y, T0, T1 = 2520, 0.2, 2, 2000, 2026
 GRID = [('lstm', dict(h=h, L=L)) for h in (16, 32) for L in (10, 20)] + [('ridge', dict(alpha=a, L=20)) for a in (1.0, 100.0, 10000.0)]
-NJ = int(os.environ.get('NJ', 4))
+NJ = int(os.environ.get('NJ', 4)); NULL = os.environ.get('NULL', 'shuffle'); PTAG = 'signnull' if NULL == 'sign' else 'placebo'
 
 def load():
     ff = pd.read_pickle(f'{PROC}/ff3_daily.pkl').loc['1988-01-01':]
     if SER == 'Mkt': r = np.log1p(ff['Mkt-RF'] + ff['RF'])
     else: r = np.log1p(pd.read_pickle(f'{PROC}/ind49_daily.pkl').loc['1988-01-01':, SER])
     r = r.dropna(); r = r.iloc[:len(r) // 2 * 2]
-    if SEED >= 0: r = pd.Series(np.random.default_rng(1000 + SEED).permutation(r.values), index=r.index)   # null world: no time-series structure
+    if SEED >= 0 and NULL == 'sign':   # null world that keeps volatility clustering: sizes stay in order, signs are shuffled
+        r = pd.Series(np.abs(r.values) * np.random.default_rng(2000 + SEED).permutation(np.sign(r.values)), index=r.index)
+    elif SEED >= 0: r = pd.Series(np.random.default_rng(1000 + SEED).permutation(r.values), index=r.index)   # null world: no time-series structure
     return r
 
 def vmd(x):
@@ -35,7 +37,7 @@ def causal_chunk(p, ts):
     return out
 
 def features(r):
-    p = np.cumsum(r.values); N = len(p); tag = f'{SER}_{"real" if SEED < 0 else "placebo%d" % SEED}'
+    p = np.cumsum(r.values); N = len(p); tag = f'{SER}_{"real" if SEED < 0 else PTAG + str(SEED)}'
     cache = f'{OUT}/arenaC_feat_{tag}.npz'
     if os.path.exists(cache): z = np.load(cache); return z['XC'], z['XF']
     ts = np.arange(W - 1, N); chunks = np.array_split(ts, NJ * 8)
@@ -106,7 +108,7 @@ if __name__ == '__main__':
         val.setdefault((dec, sc, sh), np.full((len(GRID), len(blocks)), np.nan))[gi, bi] = v
     test = np.concatenate([b[2] for b in blocks]); bm = np.full(N, np.nan)
     for Y, tr_all, te in blocks: bm[te] = y[tr_all].mean()                                  # benchmark: training-window mean return
-    tag = f'{SER}_{"real" if SEED < 0 else "placebo%d" % SEED}'
+    tag = f'{SER}_{"real" if SEED < 0 else PTAG + str(SEED)}'
     out = dict(series=SER, seed=SEED, grid=GRID, dates=idx[test], y=y[test], bm=bm[test], block=np.concatenate([[bi] * len(b[2]) for bi, b in enumerate(blocks)]),
                preds={k: v[:, test] for k, v in preds.items()}, val=val, years=[b[0] for b in blocks])
     pickle.dump(out, open(f'{OUT}/arenaC_{tag}.pkl', 'wb')); print('done', tag, round(time.time() - t0), 's', flush=True)

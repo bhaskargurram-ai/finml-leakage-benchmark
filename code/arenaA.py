@@ -22,6 +22,15 @@ OOS_START, VAL_YEARS, K_SEL = 1957, 10, 6
 EST_START = '1931-12'   # first month with a one-sided filter value (60-month burn-in); every configuration and arm starts here
 
 gw = pd.read_pickle(f'{PROC}/gw_monthly.pkl').loc['1926-12':'2024-12']
+UPSTREAM = bool(os.environ.get('UPSTREAM')) and PLACEBO_SEED >= 0
+if UPSTREAM:
+    # Null world created before any transformation: the months of the market return are put in random order, the price index is
+    # rebuilt from the permuted price changes, and dp, dy and ep are recomputed from it before the filters are run. Dividends,
+    # earnings, the risk-free rate and all other predictors (including b/m, which cannot be rebuilt from the index) stay in place.
+    gw = gw.copy(); _pm = 1 + np.random.default_rng(5000 + PLACEBO_SEED).permutation(len(gw) - 1)
+    _g = (gw.Index / gw.Index.shift(1)).values
+    gw.iloc[1:, gw.columns.get_loc('Index')] = gw.Index.iloc[0] * np.cumprod(_g[_pm])
+    gw.iloc[1:, gw.columns.get_loc('CRSP_SPvw')] = gw.CRSP_SPvw.values[_pm]
 d = pd.DataFrame(index=gw.index)
 d['dp'] = np.log(gw.D12) - np.log(gw.Index)
 d['dy'] = np.log(gw.D12) - np.log(gw.Index.shift(1))
@@ -93,7 +102,7 @@ def fit_predict(name, p, Xtr, ytr, Xte):
 
 def run_config(scale, pub, hp, fsel):
     df = build(pub, hp)
-    if PLACEBO_SEED >= 0:
+    if PLACEBO_SEED >= 0 and not UPSTREAM:
         rng = np.random.default_rng(PLACEBO_SEED); perm = rng.permutation(len(df))
         df[['y', 'rex']] = df[['y', 'rex']].values[perm]
     feats = [c for c in df.columns if c not in ('y', 'rf', 'rex')]
@@ -140,9 +149,10 @@ if __name__ == '__main__':
     if os.environ.get('ONLY_NOSCALE'): combos = [c for c in combos if c[0] == 0]
     if os.environ.get('ONLY_CLEAN'): combos = [(0, 0, 0, 0)]
     if os.environ.get('ONLY_HP1'): combos = [c for c in combos if c[2] == 1]
+    if os.environ.get('ONLY_HP_FSEL'): combos = [c for c in combos if c[0] == 0 and c[1] == 0]
     if os.environ.get('ONLY_HP0_NOSCALE'): combos = [c for c in combos if c[2] == 0 and c[0] == 0]
     res = Parallel(n_jobs=4)(delayed(run_config)(*c) for c in combos)
-    tag = 'real' if PLACEBO_SEED < 0 else f'placebo{PLACEBO_SEED}'
+    tag = 'real' if PLACEBO_SEED < 0 else f'{"upstream" if UPSTREAM else "placebo"}{PLACEBO_SEED}'
     if DETREND != 'hp': tag += f'_detrend-{DETREND}'
     pickle.dump(res, open(f'{OUT}/arenaA_{tag}.pkl', 'wb'))
     print('done', tag, round(time.time() - t0), 's')

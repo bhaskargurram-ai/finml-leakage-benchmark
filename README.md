@@ -1,6 +1,6 @@
 # "Evaluation leakage in financial machine learning: A factorial benchmark, literature audit, and walk-forward protocol"
 
-Public code: https://github.com/bhaskargurram-ai/finml-leakage-benchmark (archived release v1.2.0: https://doi.org/10.5281/zenodo.25249736). Author: Bhaskar Gurram. Target journal: International Journal of Forecasting.
+Public code: https://github.com/bhaskargurram-ai/finml-leakage-benchmark (archived release v1.2.0: https://doi.org/10.5281/zenodo.25249736). Author: Bhaskar Gurram.
 
 ## Contents
 - `code/`: the full pipeline. `run_all.sh` reproduces every number, table and figure on a 4-core CPU in about 6 hours (Arena C needs `torch` and `vmdpy`).
@@ -23,6 +23,7 @@ All data are public. `code/download_data.sh` fetches the Kenneth R. French Data 
 | Bootstrap intervals (incl. the HP-off configuration), CW/DM tests, SPA, detrending arms, HP-solo diagnosis | `inference_A.py`, `tab_nohpA.py` | `arenaA_bootstrap.csv`, `nohp_A.csv`, `clean_inference_A.csv`, `spa_A.json`, `detrend_arms_A.csv`, `hp_solo_diag_A.csv` |
 | CER anatomy | `cer_diag.py` | `cer_diag_A.csv` |
 | Arena A placebo (100 permutations) | `arenaA.py <seed>`, `placebo_A_summary.py` | `arenaA_placebo_cells.csv`, `arenaA_placebo_summary.csv` |
+| Arena A upstream placebo (null data created before the filters; 100 permutations) | `UPSTREAM=1 arenaA.py <seed>`, `placebo_A_upstream.py`, `tab_upstreamA.py` | `arenaA_upstream_cells.csv`, `arenaA_upstream_summary.csv`, `arenaA_upstream_hp_effect.csv` |
 | Regimes, start date, fluctuation statistic | `regime_A.py` | `regimeA.csv`, `window_start_A.csv`, `gr_fluct_A.csv` |
 | Regime-uniformity AUC | `regime_auc.py` | `regime_scores_A.csv`, `regime_scores_B.csv`, `regime_auc.csv` |
 | Arena B main table, Shapley values, DSR, PBO | `arenaB.py`, `analyze_B.py`, `extra_B.py`, `dsr_moments.py` | `arenaB_real_*.csv/json`, `dsr_moments_B.json` |
@@ -30,6 +31,7 @@ All data are public. `code/download_data.sh` fetches the Kenneth R. French Data 
 | Arena B costs and placebo | `robust_B.py`, `placebo_B_summary.py`, `placebo_B_ext.py` | `robustB_costs.csv`, `arenaB_placebo_summary5.csv` |
 | Arena C table, Shapley values, bootstrap, placebo (20 permutations), figure | `arenaC.py`, `analyze_C.py`, `tab_fig_C.py` | `arenaC_cells.csv`, `arenaC_shapley.csv`, `arenaC_bootstrap.csv`, `arenaC_placebo_cells.csv`, `arenaC_placebo_summary.csv` |
 | Arena C matched-window control (centred against trailing 256-day VMD) | `arenaC_matched.py`, `analyze_C_matched.py` | `arenaC_matched.csv` |
+| Arena C null that keeps volatility clustering (signs shuffled, 20 permutations) | `NULL=sign arenaC.py Mkt <seed>`, `analyze_C_sign.py` | `arenaC_signnull_cells.csv`, `arenaC_signnull_summary.csv` |
 | Audit counts, Wilson intervals, test-retest agreement | `openalex_audit.py`, `audit_pass2.py` | `audit_highrisk.json`, `audit_retest.csv` |
 
 ## Main numbers (all from `results/`)
@@ -37,9 +39,10 @@ All data are public. `code/download_data.sh` fetches the Kenneth R. French Data 
 - **All five channels on.** R2_OS rises by 2.5 to 6.0 points for eight of nine families (MLP 15.3). Best of grid: 8.66 points [4.33, 14.95] on 35 points, 4.37 points [1.90, 8.44] on 28 points.
 - **HP off, four other channels on** (`results/nohp_A.csv`). Families change by -0.4 to 1.5 points (MLP 3.3); best of grid rises by 5.94 points [1.87, 11.88] on 35 points and 1.65 points [-0.47, 4.52] on 28 points.
 - **SCALE.** Exactly 0.00 for LightGBM and the random forest (LightGBM runs deterministically on unstandardised inputs).
-- **Placebo, Arena A, 100 permutations.** With FSEL and TUNE on, R2_OS is positive in 84% of null worlds and Clark-West rejects at 5% in 31%; the clean pipeline rejects in 0%. HP has no effect in the null worlds.
+- **Placebo, Arena A, 100 permutations.** With FSEL and TUNE on, R2_OS is positive in 84% of null worlds and Clark-West rejects at 5% in 31%; the clean pipeline rejects in 0%. HP has no effect in these target-permutation null worlds.
+- **Upstream placebo, Arena A, 100 permutations** (returns shuffled, price and valuation ratios rebuilt, filters re-run). Clean: best-of-grid mean R2_OS -1.13%, Clark-West rejects in 4% to 8% of null worlds. HP alone: ridge mean 2.24%, positive in 98%, Clark-West rejects in 100%; HP raises R2_OS by 2.2 to 4.2 points on average within a null world.
 - **Arena B, 49 industries, 1991-2026.** Clean ML has a gross Sharpe ratio of about 0.4 and a net Sharpe ratio between -0.26 and -0.13; momentum earns 0.29 net. ALIGN alone gives a net Sharpe ratio of 7.8. Shuffled CV gives a validation IC of 14.7% against 2.2% out of sample.
-- **Arena C, VMD + LSTM, daily returns of six series, 2000-2026.** Clean R2_OS is between -4.7% and 0.05% across six series and two models; no clean bootstrap interval lies above zero. A full-series VMD (DECOMP) alone gives 32.3% to 58.4% for the LSTM and 36.3% to 76.0% for ridge; with the three other channels also on, 28.9% to 57.7% and 36.6% to 75.7%, with hit rates of 68% to 83%. With DECOMP off and the three other channels on, the LSTM changes by -0.32 to 0.65 points. Matched-window control (two-sided VMD on a centred 256-day window, other channels off): 46.0% to 52.5% for the LSTM and 61.2% to 67.7% for ridge, so the inflation comes from look-ahead, not window length. Placebo (shuffled market returns, 20 permutations): clean LSTM mean -0.26%, never positive; DECOMP alone 35.6% (33.8% to 38.5%), Clark-West rejects in 20 of 20.
+- **Arena C, VMD + LSTM, daily returns of six series, 2000-2026.** Clean R2_OS is between -4.7% and 0.05% across six series and two models; no clean bootstrap interval lies above zero. A full-series VMD (DECOMP) alone gives 32.3% to 58.4% for the LSTM and 36.3% to 76.0% for ridge; with the three other channels also on, 28.9% to 57.7% and 36.6% to 75.7%, with hit rates of 68% to 83%. With DECOMP off and the three other channels on, the LSTM changes by -0.32 to 0.65 points. Matched-window control (two-sided VMD on a centred 256-day window, other channels off): 46.0% to 52.5% for the LSTM and 61.2% to 67.7% for ridge, so the inflation comes from look-ahead, not window length. Placebo (shuffled market returns, 20 permutations): clean LSTM mean -0.26%, never positive; DECOMP alone 35.6% (33.8% to 38.5%), Clark-West rejects in 20 of 20. Sign-shuffle null (volatility clustering kept, 20 permutations): DECOMP alone gives 29.5% to 56.4% for the LSTM and 35.2% to 76.1% for ridge; the real values (58.4%, 76.0%) are at the top of that range.
 - **Audit.** 13 of 26 papers (50%) carry at least one high-risk code in the first pass, 15 (58%) in the second; test-retest agreement of the automated coding is 92.6%.
 
 ## Notes on the implementation
