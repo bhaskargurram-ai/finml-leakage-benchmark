@@ -30,7 +30,7 @@ bash code/run_all.sh        # run from the repository root
 - **Placebo.** In 100 null worlds for Arena A, the leaky pipeline has positive R²_OS in 84% and a 5% Clark–West rejection in 31%. In five null worlds for Arena B, the four subtle channels raise the gross Sharpe ratio from 0.01 to 0.19 on average.
 
 ## Citation
-Software archive: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25144769.svg)](https://doi.org/10.5281/zenodo.25144769)
+Software archive: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25221422.svg)](https://doi.org/10.5281/zenodo.25221422)
 
 If you use this code, please cite the Zenodo archive above and the paper (paper citation will be added on publication).
 
