@@ -16,7 +16,7 @@ python3 code/cer_diag.py results/arenaA_real.pkl results
 python3 code/inference_A.py results/arenaA_real.pkl results                 # bootstrap, CW/DM, SPA, control arms
 python3 code/placebo_A_summary.py results
 mkdir -p results/upstream; for s in $(seq 0 99); do UPSTREAM=1 ONLY_HP_FSEL=1 python3 code/arenaA.py data/proc results/upstream $s $M; done   # upstream placebo (~40 min)
-python3 code/placebo_A_upstream.py results/upstream results
+python3 code/placebo_A_upstream.py results/upstream results; python3 code/upstream_subperiod_A.py results/upstream results
 # --- Arena B
 NJ=4 python3 code/arenaB.py data/proc results                               # real data (~55 min)
 bash code/run_placeboB.sh                                                    # 2 full null worlds (~70 min)
